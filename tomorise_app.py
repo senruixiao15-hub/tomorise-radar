@@ -62,6 +62,7 @@ def tier(v):
 
 
 def post_date(p):
+    if p.get('published_precision')=='day':return date.fromisoformat(p['published_at'][:10])
     return datetime.fromisoformat(p['published_at'].replace('Z','+00:00')).astimezone(TZ).date()
 
 
@@ -96,13 +97,14 @@ def overview_metrics(ps, collabs):
     cols[0].metric('官号内容样本',len(ps));cols[0].caption('去重原帖；不含商业Collab')
     cols[1].metric('样本累计播放',integer(sum(values)) if values else 'N/A');cols[1].caption(f'有效{len(values)}/{len(video)}条视频；非周期新增')
     cols[2].metric('平均 ER by Views',percent(mean(ers)) if ers else 'N/A');cols[2].caption(f'Likes + Comments；n={len(ers)}')
-    cols[3].metric('已发现商业合作达人',len({p['creator'] for p in collabs}));cols[3].caption(f'{len(collabs)}条已披露合作；非全量')
+    confirmed=[p for p in collabs if p['collaboration']=='已确认商业合作']
+    cols[3].metric('已确认商业合作达人',len({p['creator'] for p in confirmed}));cols[3].caption(f'{len(confirmed)}条已披露合作；另有{len(collabs)-len(confirmed)}条疑似；非全量')
 
 
 def metric_frame(ps):
     rows=[]
     for p in ps:
-        rows.append({'品牌':p['brand'],'平台':p['platform'],'发布日期':str(post_date(p)),'账号':p['account'],'标题':p['title'],'中文简介':p['summary'],'层级':p['layer'],'分类':p['category'],'形式':p['format'],'播放量':p['views'],'播放为约数':p.get('views_approx',False),'点赞':p['likes'],'评论':p['comments'],'分享':p['shares'],'ER by Views %':er(p),'ER by Followers %':er(p,'followers'),'采集时粉丝':p['followers'],'粉丝为约数':p.get('followers_approx',False),'CTA':p.get('cta'),'CTA类型':p['cta_type'],'合作性质':p['collaboration'],'合作证据':p['evidence'],'原帖':p['url'],'分析输入':'Caption','采集时间':p['observed_on']})
+        rows.append({'品牌':p['brand'],'平台':p['platform'],'发布日期':str(post_date(p)),'达人 / 账号':p['account'],'标题':p['title'],'视频内容简介':p['summary'],'层级':p['layer'],'分类':p['category'],'形式':p['format'],'播放量':p['views'],'播放为约数':p.get('views_approx',False),'点赞':p['likes'],'评论':p['comments'],'分享':p['shares'],'ER by Views %':er(p),'ER by Followers %':er(p,'followers'),'采集时粉丝':p['followers'],'粉丝为约数':p.get('followers_approx',False),'CTA':p.get('cta'),'CTA类型':p['cta_type'],'合作性质':p['collaboration'],'合作证据':p['evidence'],'原帖':p['url'],'分析输入':'Caption','采集时间':p['observed_on'],'指标来源说明':p.get('metrics_note','Instagram公开页面采集')})
     return pd.DataFrame(rows)
 
 
@@ -116,8 +118,10 @@ def csv_bytes(frame):
 def post_table(ps,key):
     frame=metric_frame(ps)
     if frame.empty:st.warning('当前筛选没有帖子样本；请调整品牌、平台或时间。');return
-    view=frame[['品牌','发布日期','标题','层级','播放量','点赞','评论','ER by Views %','原帖']]
-    st.dataframe(view,hide_index=True,width='stretch',column_config={'原帖':st.column_config.LinkColumn('原帖',display_text='打开 ↗'),'ER by Views %':st.column_config.NumberColumn(format='%.2f%%'),'播放量':st.column_config.NumberColumn(format='localized')})
+    columns=['品牌','发布日期','标题','视频内容简介','层级','播放量','点赞','评论','ER by Views %','原帖']
+    if any(p['scope']=='kol' for p in ps):columns=['品牌','达人 / 账号','发布日期','标题','视频内容简介','合作性质','播放量','点赞','评论','ER by Views %','原帖']
+    view=frame[columns]
+    st.dataframe(view,hide_index=True,width='stretch',row_height=110,column_config={'视频内容简介':st.column_config.TextColumn(width='large',help='中文简介，当前仅Caption初判；双击单元格可查看完整文字'),'原帖':st.column_config.LinkColumn('原帖',display_text='打开 ↗'),'ER by Views %':st.column_config.NumberColumn(format='%.2f%%'),'播放量':st.column_config.NumberColumn(format='localized')})
     st.download_button('↓ 导出当前逐帖CSV',csv_bytes(frame),file_name=f'tomorise-{key}-{CUTOFF}.csv',mime='text/csv',key='csv_'+key)
     coverage(ps)
 
@@ -154,6 +158,7 @@ def post_detail(ps,key):
         st.markdown('**CTA**');st.write(p.get('cta') or '无明确CTA')
         st.markdown('**合作/来源证据**');st.write(p['evidence'])
         st.caption(p['analysis_status'])
+        if p.get('metrics_note'):st.caption(p['metrics_note'])
         st.caption(f"ER-V={percent(er(p))}；ER-F={percent(er(p,'followers'))}。统一分子Likes+Comments，不含Shares。Followers={integer(p['followers'])}，于{p['followers_observed_on']}采集，并非发布时粉丝；舍入分母得到约值。")
         marked=p['id'] in st.session_state.radar_favorites
         if st.button('★ 取消收藏' if marked else '☆ 收藏内容',key=key+'_fav'):
@@ -201,8 +206,52 @@ def overview_page():
     st.subheader('值得打开的真实内容');cards(sorted(selected(),key=lambda p:p['views'] or -1,reverse=True),limit=3)
 
 
+def report_markdown(scope,lo,hi,label):
+    ps=[p for p in raw_records() if p['scope']==scope and matches(p,dates=False) and lo<=post_date(p)<=hi]
+    title='社媒' if scope=='organic' else 'KOL'
+    lines=[f'## {title}{label}总结',f'周期：{lo}—{hi} · 数据观测截止 {CUTOFF} · 样本 n={len(ps)}',
+        '范围：沿用品牌、平台、关键词筛选；报告周期独立于下方逐帖时间筛选。公开定向抽样，完整覆盖率未知；累计指标不是本周期新增。']
+    if not ps:return '\n\n'.join(lines+['本周期尚无已收录内容，不能认定竞品没有发布或合作。暂无足够证据生成策略变化结论。'])
+    vals=[p['views'] for p in ps if p.get('views') is not None];ers=[er(p) for p in ps if er(p) is not None]
+    lines.append(f'**表现概览**：收录{len(ps)}条；有效播放样本{len(vals)}/{len(ps)}，累计播放约{integer(sum(vals)) if vals else "N/A"}；平均ER-V {percent(mean(ers)) if ers else "N/A"}（n={len(ers)}，Likes+Comments）。')
+    if scope=='kol':
+        n=sum(p['collaboration']=='已确认商业合作' for p in ps)
+        lines.append(f'**合作规模**：{len({p["creator"] for p in ps})}位达人；{n}条原帖确认商业合作，{len(ps)-n}条疑似。新增/重复合作人数因完整历史不足为N/A。')
+    count=lambda key:'；'.join(f'{k} {sum(p[key]==k for p in ps)}条' for k in sorted({p[key] for p in ps}))
+    lines.append('**竞品与内容方向**：'+count('brand')+'。分类：'+count('category')+'。层级：'+count('layer')+'。')
+    lines.append('**CTA观察**：'+count('cta_type')+'。CTA存在不等于实际带来转化。')
+    lines.append('**代表内容及具体简介**')
+    for p in sorted(ps,key=lambda p:p.get('views') or -1,reverse=True)[:3]:
+        lines.append(f'- [{p["brand"]} · {p["title"]}]({p["url"]})：约{integer(p["views"])}播放，ER-V {percent(er(p))}。{p["summary"]}')
+    available={p['id'] for p in ps}
+    relevant=[x for x in LEARNINGS if set(x[2])<=available]
+    lines.append('**Learning与下周期行动（待验证）**')
+    if relevant:
+        for x in relevant:lines.append(f'- {x[1]}：{x[6]} 行动：{x[7]} KPI：{x[8]}。依据为上述原帖，效果解释可信度低。')
+    else:
+        p=max(ps,key=lambda p:p.get('views') or -1)
+        lines.append(f'- 可把“{p["title"]}”作为单条脚本参考，先测试1条对应Grades 1–9的内容，使用独立追踪链接，记录有效评论和试听开始数。样本不能证明该类型普遍最佳。')
+    lines.append('**变化与限制**：历史未完整回填，环比增长、全量发布频次、新Campaign/新达人判定为N/A；当前只能描述已收录动作。仅Caption分析；供应商与平台采集时间、舍入口径可能不同。')
+    return '\n\n'.join(lines)
+
+
+def report_header(scope):
+    st.subheader('周报与月报 · 本周期重点')
+    week=CUTOFF-timedelta(days=CUTOFF.weekday());month=CUTOFF.replace(day=1)
+    previous_month_end=month-timedelta(days=1)
+    choices={'本周（截至快照）':(week,CUTOFF,'周报'),'上周（完整自然周）':(week-timedelta(days=7),week-timedelta(days=1),'周报'),'本月（截至快照）':(month,CUTOFF,'月报'),'上月（完整自然月）':(previous_month_end.replace(day=1),previous_month_end,'月报')}
+    left,right=st.columns(2)
+    for col,options,key in [(left,list(choices)[:2],'weekly'),(right,list(choices)[2:],'monthly')]:
+        with col,st.container(border=True):
+            choice=st.selectbox('报告周期',options,key=f'{scope}_{key}')
+            lo,hi,label=choices[choice];report=report_markdown(scope,lo,hi,label)
+            st.markdown(report)
+            st.download_button('↓ 导出'+label,report.encode(),file_name=f'tomorise-{scope}-{key}-{lo}-{hi}.md',mime='text/markdown',key=f'{scope}_{key}_download')
+    st.divider()
+
+
 def social_page():
-    st.title('Social Media · 社媒监测');context();ps=selected('organic')
+    st.title('Social Media · 社媒监测');report_header('organic');context();ps=selected('organic')
     a,b,c,d=st.tabs(['内容卡片','逐帖记录','播放榜','发布时间分布'])
     with a:cards(sorted(ps,key=lambda p:p['views'] or -1,reverse=True));coverage(ps)
     with b:post_table(ps,'social');post_detail(ps,'social')
@@ -221,9 +270,13 @@ def social_page():
 
 
 def kol_page():
-    st.title('KOL · 达人合作');context();ps=selected('kol');a,b,c=st.tabs(['合作记录与资源库','Modash公开发现','月度已发现规模'])
+    st.title('KOL · 达人合作');report_header('kol');context()
+    annual=st.toggle('逐帖查看近一年',value=True,help='默认2025-12-17—2026-12-16，保留品牌、平台及关键词筛选；关闭后使用侧栏日期。')
+    ps=[p for p in raw_records() if p['scope']=='kol' and matches(p,dates=False) and CUTOFF-timedelta(days=364)<=post_date(p)<=CUTOFF] if annual else selected('kol')
+    if annual:st.caption(f'KOL逐帖有效周期：{CUTOFF-timedelta(days=364)}—{CUTOFF}；年度回溯进行中，非全量。')
+    a,b,c,d=st.tabs(['合作记录与资源库','Modash公开发现','月度已发现规模','Modash年度回溯'])
     with a:
-        cols=st.columns(3);cols[0].metric('已发现合作达人',len({p['creator'] for p in ps}));cols[1].metric('已披露商业合作帖',len(ps));cols[2].metric('合作累计播放','≈ '+integer(sum(p['views'] for p in ps if p['views'] is not None)) if ps else 'N/A')
+        cols=st.columns(3);cols[0].metric('已发现合作达人（含疑似）',len({p['creator'] for p in ps}));cols[1].metric('确认 / 疑似合作帖',f'{sum(p["collaboration"]=="已确认商业合作" for p in ps)} / {sum(p["collaboration"]!="已确认商业合作" for p in ps)}');cols[2].metric('样本累计播放（含疑似）','≈ '+integer(sum(p['views'] for p in ps if p['views'] is not None)) if ps else 'N/A')
         post_table(ps,'kol');post_detail(ps,'kol')
         for creator in DATA['creators']:
             cp=[p for p in ps if p['creator']==creator['id']]
@@ -231,7 +284,9 @@ def kol_page():
             with st.container(border=True):
                 st.subheader(creator['name']);st.markdown(f"[@{creator['handle']}]({creator['url']})")
                 st.write(f"{creator['followers_raw']}粉丝（约值） · {tier(creator['followers'])} · {creator['category']}")
-                st.write(creator['fit']);st.caption('国家、受众画像、费用：N/A。已核验合作为高中SAT/ACT，不能直接当作Grades 1–9匹配。')
+                st.write(creator['fit']);st.caption('档案来源：'+creator['source'])
+                if creator.get('location'):st.caption('地区：'+creator['location'])
+                st.caption('没有披露的费用、Leads、CPA、ROI均为N/A；粉丝为当前档案快照，非发帖时粉丝。')
     with b:
         st.info('独立候选池：没有竞品合作证据，不进入合作总量。品牌筛选不用于此通用发现池；按平台、关键词和画像观测日期筛选。')
         cs=[c for c in DATA['modash'] if (platform=='全部' or c['platform']==platform) and start<=date.fromisoformat(c['observed_on'])<=end and (not query or query.casefold() in json.dumps(c,ensure_ascii=False).casefold())]
@@ -245,6 +300,16 @@ def kol_page():
         for p in ps:monthly.setdefault((str(post_date(p))[:7],p['brand']),[]).append(p)
         st.dataframe(pd.DataFrame([{'月份':m,'品牌':b,'去重达人':len({p['creator'] for p in ss}),'合作帖数':len(ss),'播放量约值':sum(p['views'] for p in ss if p['views'] is not None),'新增/重复':'N/A：历史不足'} for (m,b),ss in monthly.items()]),hide_index=True,width='stretch')
         st.caption('只展示监测期已发现规模；未知月份不填0，不把首次发现当作品牌历史首次合作。')
+    with d:
+        audit=DATA.get('annual_audit',{})
+        st.write(f'目标回溯：{audit.get("start","N/A")}—{audit.get("end","N/A")} · {audit.get("status","未开始")}')
+        st.caption(audit.get('source',''))
+        st.info('Discovery历史提及/合作品牌匹配不是近一年合作总量；逐位进入Last 12 months后再核验原帖。未确认候选不进入正式合作统计。')
+        st.dataframe(pd.DataFrame(audit.get('queries',[])),hide_index=True,width='stretch')
+        st.caption('Brand mentions查询：'+audit.get('brand_mentions','N/A'))
+        st.subheader('无法回溯完整数据的Story')
+        st.dataframe(pd.DataFrame(DATA.get('kol_unavailable',[])),hide_index=True,width='stretch',column_config={'source_url':st.column_config.LinkColumn(display_text='Modash依据 ↗')})
+        st.link_button('打开Modash历史合作检索','https://marketer.modash.io/legacy-discovery/instagram')
 
 
 LEARNINGS=[
