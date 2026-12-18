@@ -41,7 +41,7 @@ def link(url,label='查看原帖'):
 
 def table(headers,rows):
     if not rows:st.caption('当前范围没有可引用记录。');return
-    st.html('<div class="tr-table tr-posts"><table><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in r)+'</tr>' for r in rows)+'</tbody></table></div>')
+    st.html('<div class="tr-table"><table><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in r)+'</tr>' for r in rows)+'</tbody></table></div>')
 
 def banner(page):
     title,sub={
