@@ -14,7 +14,7 @@ import radar_core as core
 E=lambda x:html.escape(str(x if x is not None else 'N/A'))
 
 SECTIONS={
-'overview':[('metrics','时间与核心数据'),('findings','近期核心发现'),('brands','近期品牌重点'),('comparison','品牌横向对照'),('feed','近期动态'),('library','值得打开的真实内容')],
+'overview':[('metrics','时间与核心数据'),('findings','近期核心发现'),('brands','近期品牌重点'),('feed','近期动态'),('library','值得打开的真实内容')],
 'social':[('reports','周报与月报'),('brands','品牌监测概览'),('posts','具体发帖'),('performance','竞品官号表现'),('views','高播放榜'),('engagement','高互动榜'),('updates','数据更新')],
 'kol':[('reports','周报与月报'),('changes','最新变化'),('strategy','竞品打法分析'),('posts','逐帖记录'),('scale','月度KOL规模'),('ranking','播放榜'),('editor','编辑看板'),('updates','Modash更新')],
 'insights':[('top','达人视频TOP 5'),('creators','近期建议关注的达人'),('social','社媒内容洞察'),('tests','TomoRise可以测试的方向')]}

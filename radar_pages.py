@@ -48,7 +48,6 @@ class Dashboard:
                 st.markdown('**社媒营销重点**  '+(c.common(a,'topic') if a else '本期尚未收录'))
                 st.markdown('**KOL营销重点**  '+(c.common(b,'creator_category')+'；内容涉及'+c.common(b,'topic') if b else '本期尚未发现可引用合作'))
                 for p in c.pick_cases(g,2):st.markdown(f'**近期亮点** {p["highlight"]} [查看原帖]({p["url"]})')
-        u.section('overview','comparison');u.brand_comparison(self.ps,self.brands)
         u.section('overview','feed');source=st.radio('动态来源',['全部','社媒官号','达人合作'],horizontal=True)
         feed=[p for p in self.ps if source=='全部' or p['source']==source];u.records(feed,'overview_feed',mode='feed');self.export(feed,'recent')
         u.section('overview','library');st.caption('按创意、家长痛点、教学价值与产品植入选取，保留真实封面与原帖；不要求都是高播放。')
