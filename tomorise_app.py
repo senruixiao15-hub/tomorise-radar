@@ -13,16 +13,19 @@ from zoneinfo import ZoneInfo
 import altair as alt
 import pandas as pd
 import streamlit as st
+import radar_core as core
+import radar_ui as ui
+from radar_pages import Dashboard
 
 ROOT = Path(__file__).resolve().parent
 TZ = ZoneInfo('Asia/Shanghai')
 st.set_page_config(page_title='Tomorise Radar | 竞品监测', page_icon='🌱', layout='wide')
 
 @st.cache_data(ttl=60)
-def load_data():
+def load_data(version):
     return json.loads((ROOT / 'data.json').read_text(encoding='utf-8'))
 
-DATA = load_data()
+DATA = load_data((ROOT / 'data.json').stat().st_mtime_ns)
 CUTOFF = date.fromisoformat(DATA['meta']['cutoff'])
 if 'radar_edits' not in st.session_state:
     st.session_state.radar_edits = {}
@@ -144,7 +147,7 @@ def cards(ps,limit=None):
             st.markdown(f"**{html.escape(p['title'])}**")
             st.write(p['summary'])
             st.caption(f"播放 {'≈ ' if p.get('views_approx') else ''}{integer(p['views'])} ｜ {p['layer']} ｜ ER-V {percent(er(p))}")
-            st.link_button('打开原帖 ↗',p['url'],width='stretch')
+            st.link_button('查看原帖',p['url'],width='stretch')
 
 
 def post_detail(ps,key):
@@ -372,32 +375,42 @@ def insights_page():
         st.caption('当前模板化Learning只有在证据仍位于选中范围时展示；新增内容需完成分类与复核后再生成新结论。')
 
 
+# Shared entrypoint: the month widget is outside pages so navigation preserves it.
 with st.sidebar:
-    st.markdown('## 🌱 tomorise')
-    st.caption('COMPETITOR RADAR · 北美')
+    st.markdown('## 🌱 TomoRise')
+    st.caption('市场情报 · 北美 Math & ELA')
+
+page_ref={}
+def render_page(name):
+    getattr(page_ref['dashboard'],name)()
 
 pg=st.navigation([
-    st.Page(overview_page,title='Overview｜竞品总览',icon=':material/dashboard:',default=True,url_path='overview'),
-    st.Page(social_page,title='Social Media｜社媒',icon=':material/campaign:',url_path='social'),
-    st.Page(kol_page,title='KOL｜达人合作',icon=':material/groups:',url_path='kol'),
-    st.Page(insights_page,title='Insights｜洞察策略',icon=':material/insights:',url_path='insights')])
-
+    st.Page(lambda:render_page('overview'),title='Overview｜总览',default=True,url_path='overview'),
+    st.Page(lambda:render_page('social'),title='Social Media｜社媒',url_path='social'),
+    st.Page(lambda:render_page('kol'),title='KOL｜达人合作',url_path='kol'),
+    st.Page(lambda:render_page('insights'),title='Insights｜洞察',url_path='insights')])
+page_name={'Overview｜总览':'overview','Social Media｜社媒':'social','KOL｜达人合作':'kol','Insights｜洞察':'insights'}[pg.title]
+ui.banner(page_name)
+month,start,end,period_label=ui.periods(CUTOFF)
 with st.sidebar:
-    st.divider();st.caption('全局联动筛选')
-    brands=st.multiselect('品牌',[b['name'] for b in DATA['brands']],placeholder='全部4家品牌')
-    platform=st.selectbox('平台',['全部','Instagram','Facebook','TikTok','YouTube'])
-    period=st.selectbox('时间范围',['近7天','近30天','近90天','近365天','自定义'],index=1)
-    if period=='自定义':
-        start=st.date_input('起始日',CUTOFF-timedelta(days=29));end=st.date_input('截止日',CUTOFF)
-    else:
-        n=int(period.replace('近','').replace('天',''));end=CUTOFF;start=end-timedelta(days=n-1)
-    query=st.text_input('搜索内容 / 账号 / CTA').strip()
-    st.caption(f'预设时间以最新有效观测日{CUTOFF}为截止；避免把过期数据标成今天新采集。')
-    st.divider();st.caption('每周一09:00 · 上海时间')
-    st.caption(f'最近数据快照：{CUTOFF}')
-    if (datetime.now(TZ).date()-CUTOFF).days>7:st.warning('数据超过7天未更新，请查看更新记录。')
+    st.divider()
+    brands=st.multiselect('品牌',[b['name'] for b in DATA['brands']],key='radar_brands',placeholder='全部4家品牌')
+    platform=st.selectbox('平台',['全部','Instagram','Facebook','TikTok','YouTube'],key='radar_platform')
+    query=st.text_input('搜索内容 / 账号 / CTA',key='radar_query').strip()
+    st.caption('全页面共享品牌、平台、月份和关键词。月内分类筛选同步用于本页表现与榜单。')
+    st.caption('数据快照：'+str(CUTOFF))
+    st.caption('每周一09:00 · Asia/Shanghai')
+    if (datetime.now(TZ).date()-CUTOFF).days>7:st.warning('数据超过7天未更新，请查看更新日志。')
 
-if start>end:st.error('起始日不能晚于截止日。');st.stop()
+all_posts=core.normalized(DATA,st.session_state.radar_edits)
+creator_lookup={c['id']:c for c in DATA['creators']}
+for p in all_posts:
+    profile=creator_lookup.get(p.get('creator'),{})
+    p['creator_profile']=profile
+    p['creator_category']=profile.get('category','待核验')
+history=core.filter_posts(all_posts,brands,platform,query)
+current=core.within(history,start,end)
+page_ref['dashboard']=Dashboard(DATA,history,current,start,end,month,period_label,{'csv_bytes':csv_bytes,'post_detail':post_detail,'cards':cards,'root':ROOT})
 pg.run()
 
 with st.expander('数据来源、覆盖与维护'):
@@ -417,7 +430,7 @@ with st.expander('数据来源、覆盖与维护'):
                 if not isinstance(v,dict) or set(v)-{'layer','summary','note','edited_at'} or v.get('layer','上层') not in ('上层','中层','下层'):raise ValueError('修正字段无效')
                 if any(not isinstance(x,str) or len(x)>20000 for x in v.values()):raise ValueError('修正内容无效')
             for key,value in obj['actions'].items():
-                if key not in {i[0] for i in LEARNINGS} or not isinstance(value,dict) or value.get('status','待执行') not in ('待执行','测试中','已验证','暂缓'):raise ValueError('行动记录无效')
+                if key not in {i[0] for i in LEARNINGS} | {'test:'+p['platform']+':'+p['id'] for p in DATA['posts']} or not isinstance(value,dict) or value.get('status','待执行') not in ('待执行','测试中','已验证','暂缓'):raise ValueError('行动记录无效')
             st.session_state.radar_edits=obj['edits'];st.session_state.radar_favorites=obj['favorites'];st.session_state.radar_actions=obj['actions'];st.rerun()
         except (ValueError,TypeError,KeyError) as e:st.error('导入失败：'+str(e))
 
