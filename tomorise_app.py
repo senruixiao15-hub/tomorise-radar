@@ -15,6 +15,7 @@ import pandas as pd
 import streamlit as st
 import radar_core as core
 import radar_ui as ui
+from radar_store import read_dataset
 from radar_pages import Dashboard
 
 ROOT = Path(__file__).resolve().parent
@@ -23,9 +24,9 @@ st.set_page_config(page_title='Tomorise Radar | 竞品监测', page_icon='🌱',
 
 @st.cache_data(ttl=60)
 def load_data(version):
-    return json.loads((ROOT / 'data.json').read_text(encoding='utf-8'))
+    return read_dataset(ROOT)
 
-DATA = load_data((ROOT / 'data.json').stat().st_mtime_ns)
+DATA = load_data(((ROOT / 'data.json').stat().st_mtime_ns, (ROOT / 'data_update.json').stat().st_mtime_ns if (ROOT / 'data_update.json').exists() else 0))
 CUTOFF = date.fromisoformat(DATA['meta']['cutoff'])
 if 'radar_edits' not in st.session_state:
     st.session_state.radar_edits = {}
@@ -55,8 +56,7 @@ def percent(v):
 
 
 def er(p, denominator='views'):
-    d=p.get(denominator)
-    return (p['likes']+p['comments'])/d*100 if p.get('likes') is not None and p.get('comments') is not None and d is not None and d>0 else None
+    return core.er(p,denominator)
 
 
 def tier(v):

@@ -72,6 +72,7 @@ def periods(cutoff):
 def detail_html(p):
     src=p.get('thumbnail');cover=f'<img src="{E(src)}" alt="帖子封面" style="max-width:220px;max-height:230px;object-fit:contain">' if src and src.startswith('data:image/') else '<small>封面 N/A</small>'
     fields=[('点赞',fmt(p.get('likes'))),('评论',fmt(p.get('comments'))),('分享（单列）',fmt(p.get('shares'))),('收藏',fmt(p.get('saves'))),('ER by Views',fmt(p['er_views'],True)),('ER by Followers',fmt(p['er_followers'],True)),('粉丝快照',fmt(p.get('followers'))+' · '+p.get('followers_observed_on','N/A')),('内容分类',p['category']),('内容层级',p['layer']),('内容形式',p['format']),('产品卖点',p.get('selling_points','待核验')),('CTA原文',p.get('cta') or '无明确CTA'),('合作性质',p.get('collaboration')),('合作证据',p.get('evidence')),('分析输入',p.get('analysis_status')),('采集时间',p.get('observed_on')),('数据来源',p.get('metrics_note','Instagram公开页面')),('日期说明',p.get('published_evidence_note','原帖时间换算至Asia/Shanghai')),('Post ID',p['key'])]
+    fields += [('指标观测时间',json.dumps(p.get('metric_observed_on',{}),ensure_ascii=False) or '按采集时间'),('ER缺失说明','赞评或分母缺失，或观测日期不一致时不计算；不把历史赞评与新播放量拼成当期ER。')]
     audience=p.get('creator_profile',{})
     fields += [('美国受众（Modash估计）',fmt(audience.get('audience_us'),True)),('年龄 / 性别',audience.get('audience_demographics','待核验'))]
     return '<details><summary>展开完整数据与原文</summary>'+cover+''.join(f'<div><b>{E(k)}：</b>{E(v)}</div>' for k,v in fields)+f'<b>Original Caption</b><pre>{E(p.get("caption"))}</pre><b>中文翻译（据配文）</b><pre>{E(p.get("translation","待补充；未虚构视频画面"))}</pre></details>'

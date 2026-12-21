@@ -52,6 +52,11 @@ def interactions(p):
 
 def er(p,base='views'):
     n=interactions(p);d=p.get(base)
+    observed=p.get('metric_observed_on',{})
+    if observed:
+        dates=[observed.get(field,p.get('observed_on')) for field in ['likes','comments']]
+        dates.append(p.get('followers_observed_on') if base=='followers' else observed.get(base,p.get('observed_on')))
+        if len(set(dates))>1:return None
     return n/d*100 if n is not None and d is not None and d>0 else None
 
 def normalized(data,edits=None):

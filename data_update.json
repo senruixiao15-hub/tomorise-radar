@@ -1,0 +1,1060 @@
+{
+  "base_sha256": "8570e0f90324815fe9a214fc6330490ad62256dacc0ce2efd7686eebd95cac89",
+  "materialized_sha256": "fe4884bfbc9b137a9abb23c4c4b438cd54845ac9317e63b6ed199fd53c5d2a32",
+  "base_commit": "d9e7d0a1de080117dcc01cac6d0cee6fa809a962",
+  "observed_on": "2026-12-21",
+  "new_posts": [
+    {
+      "id": "Dg8bzNSI391",
+      "brand": "Brighterly",
+      "account": "brighterly_",
+      "published_at": "2026-12-17T22:55:56Z",
+      "views": 523,
+      "likes": null,
+      "title": "阅读等级应该限制孩子选书吗？",
+      "summary": "教育专家Claire Smizer解释阅读等级的用途，并鼓励家长保留孩子对超出等级图书的阅读兴趣；仅据配文。",
+      "caption": "Should your kid really stick to their reading level?\n\nIf they’re excited about a book, don’t let a number or letter get in the way.\n\nOur educational expert, Claire Smizer, explains what reading levels are actually for and when it’s perfectly fine to go beyond them.",
+      "topic": "阅读答疑",
+      "layer": "中层",
+      "category": "ELA及阅读知识",
+      "cta": null,
+      "cta_type": "无明确CTA",
+      "highlight": "接着解释阅读分级，进一步回答“孩子想读更难的书怎么办”，把专业内容落到选书决定。",
+      "idea": "用真人老师回答选书与阅读理解的具体问题",
+      "action": "围绕目标年级选书困惑做ELA答疑，解释兴趣、难度与理解如何兼顾，再承接试听。",
+      "learning": "同一主题可以连续回答不同家长问题；有前后两条案例可参考，仍不能据此认定新栏目成功。",
+      "selling_points": "教育专家、阅读兴趣",
+      "style": "专家答疑（据配文）",
+      "translation": "孩子一定要严格按照阅读等级选书吗？如果孩子对一本书很感兴趣，别让数字或字母挡住他们。教育专家Claire Smizer解释阅读等级的用途，以及什么时候可以超出等级阅读。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/brighterly_/reel/Dg8bzNSI391/",
+      "format": "Reel",
+      "followers": 49000,
+      "followers_approx": true,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "523",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "中层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": "未明确返回；不填0",
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhLXOo7QZsS",
+      "brand": "Cuemath",
+      "account": "cuemath_usa",
+      "published_at": "2026-12-20T16:45:37Z",
+      "views": 117,
+      "likes": 2,
+      "title": "答对之后，再问孩子怎么想到的",
+      "summary": "从家长追问解题过程切入，借创始人理念解释推理与理解的价值，结尾引导免费MathFit测评；仅据配文。",
+      "caption": "The next time your child gets a math problem right, ask them how they arrived at the answer. Their explanation can tell you much more about their understanding than the answer itself.\n\nThis is the belief with which our founder, Mr. Manan Khurma, started Cuemath over a decade ago.\n\nWe want children to understand why a method works, question their assumptions, and apply what they know to problems they have never seen before.\n\nThese are skills that extend well beyond the math classroom.\n\nHelp your child become MathFit™. Book a free MathFit™ Evaluation. Link in bio.\n\n#Cuemath #MathFit #MathEducation #CriticalThinking #ProblemSolving",
+      "topic": "作业与独立思考",
+      "layer": "中层",
+      "category": "产品介绍及核心优势",
+      "cta": "Book a free MathFit™ Evaluation. Link in bio.",
+      "cta_type": "免费学习测评",
+      "highlight": "用一个家长能直接问出口的问题，解释理解过程比只看答案更有价值，再连接品牌教学理念。",
+      "idea": "示范真人老师怎样追问孩子的解题过程",
+      "action": "用一道分年级数学题记录老师追问与孩子解释，比较看懂教学价值的反馈及试听预约。",
+      "learning": "将产品理念落成具体追问，便于广告到访家长理解真人一对一的帮助；不以播放代替转化。",
+      "selling_points": "推理、理解、MathFit测评",
+      "style": "教育理念（据配文）",
+      "translation": "孩子答对数学题后，问问他是怎样想到答案的。解释过程比答案更能反映理解程度。创始人Manan Khurma希望孩子明白方法为何有效、质疑假设，并解决没见过的问题。这些能力不限于数学课堂。主页链接可预约免费MathFit测评。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/cuemath_usa/reel/DhLXOo7QZsS/",
+      "format": "Reel",
+      "followers": 2352,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "117",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "中层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhIygKthPNC",
+      "brand": "Cuemath",
+      "account": "cuemath_usa",
+      "published_at": "2026-12-19T16:46:26Z",
+      "views": 13000,
+      "views_raw": "1.3万",
+      "views_approx": true,
+      "likes": 256,
+      "comments": 3,
+      "shares": 17,
+      "title": "两个立方体，哪一个绿色体积更多？",
+      "summary": "用绿白方块组成的两个等大立方体发问，引导亲子考虑看不见的方块，连接几何、空间推理与百分比；仅据配文。",
+      "caption": "Two cubes of the same size, made up of green and white blocks. Which one has more green volume?\n\nTry solving this puzzle with your child and see how they account for the blocks they can't see.\n\nIt's a great way to explore geometry, visual reasoning, and percentages beyond textbook exercises.\n\nHelp your child become MathFit™. Book a free MathFit™ Evaluation. Link in bio.\n\n#parenting101 #mathfit #cuemath #parentinghackcs #mathtricks",
+      "topic": "数学趣味挑战",
+      "layer": "上层",
+      "category": "数学知识及趣味挑战",
+      "cta": "Book a free MathFit™ Evaluation. Link in bio.",
+      "cta_type": "免费学习测评",
+      "highlight": "不只让用户猜答案，还追问“看不见的部分怎么算”，把趣味题连接到具体学习能力。",
+      "idea": "测试能让家长追问理由的空间推理挑战",
+      "action": "按年级出一道图形题，让用户先解释判断，再由真人老师讲解；记录有效解题评论及后续试听。",
+      "learning": "同账号新样本中该题播放突出，可测试视觉问题的参与门槛；付费放大与受众地区未知，不能据单帖推断招生效果。",
+      "selling_points": "几何、视觉推理、MathFit测评",
+      "style": "数学挑战（据配文）",
+      "translation": "两个同样大小的立方体由绿色和白色方块组成，哪个绿色体积更多？和孩子一起做题，看看他们怎样计算看不见的方块。这能探索几何、视觉推理和百分比。主页链接可预约免费MathFit测评。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/cuemath_usa/reel/DhIygKthPNC/",
+      "format": "Reel",
+      "followers": 2352,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "saves": null,
+      "creator": null,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "上层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21",
+        "comments": "2026-12-21",
+        "shares": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhDo4Vaz2Oa",
+      "brand": "Cuemath",
+      "account": "cuemath_usa",
+      "published_at": "2026-12-17T16:46:01Z",
+      "views": 188,
+      "likes": null,
+      "title": "不会选公式时，先让孩子解释怎样想",
+      "summary": "从遇题卡住、不知选哪个公式的学习困惑切入，说明可视化理解与教练引导，再邀请免费试课；仅据配文。",
+      "caption": "Ever watched your kid freeze on a math problem because they didn't know which formula to use?\n\nThat freeze usually isn't about ability. It's because they learned rules without seeing why the rules work. When kids can picture what's going on, a problem that looks scary turns into one they can work out.\n\nThis puzzle is a good test. Sit with your kid, pause before the reveal, and just ask, \"How would you figure this out?\" You'll learn a lot about how they think from what they say, whatever the answer.\n\nAt Cuemath, our coaches help kids build this kind of understanding, so maths feels like something they can figure out, not something they have to memorize.\n\nBook a free trial class. Link in bio.\n\n#Cuemath #MathPuzzle #VisualMath #MathFit",
+      "topic": "作业与独立思考",
+      "layer": "中层",
+      "category": "家长痛点及情绪共鸣",
+      "cta": "Book a free trial class. Link in bio.",
+      "cta_type": "免费试听",
+      "highlight": "先解释卡题的可能原因，再给家长一个提问方法，最后才植入教练支持与免费试课。",
+      "idea": "把“背会公式但不会用”做成老师答疑",
+      "action": "用真实题目示范老师如何帮助理解题意，分别测试Math困惑和ELA理解困惑的试听咨询。",
+      "learning": "先让家长识别学习问题，再解释一对一如何帮助，比只放免费试听口号更具体；原因是品牌说法，仍需实证。",
+      "selling_points": "可视化理解、教练引导、免费试听",
+      "style": "家长痛点（据配文）",
+      "translation": "孩子遇到题不知道选哪个公式，可能是记住规则却没理解原理。试着和孩子一起看题，先问“你会怎么想”。文案称Cuemath教练帮助孩子建立理解，而非只记忆。主页链接可预约免费试课。（原因解释为品牌说法。）",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/cuemath_usa/reel/DhDo4Vaz2Oa/",
+      "format": "Reel",
+      "followers": 2352,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "188",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "中层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": "未明确返回；不填0",
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhBF-DGwpZe",
+      "brand": "Cuemath",
+      "account": "cuemath_usa",
+      "published_at": "2026-12-16T17:02:24Z",
+      "views": 412,
+      "likes": 4,
+      "title": "公式会忘，推理能力怎样留在生活里",
+      "summary": "用学科之外的推理、陌生问题及决策价值介绍创始人使命，引导免费一对一体验；仅据配文。",
+      "caption": "Your child may not use every formula they learn in school, but the ability to reason, solve unfamiliar problems, and make informed decisions will serve them throughout life.\n\nThat’s the belief behind Cuemath and the mission of our founder, Mr. Manan Khurma: to make every child fluent in the language of math.\n\nBook a free 1:1 session with Cuemath. Link in bio.\n\n#Cuemath #MathFit #MathLearning #ProblemSolving #CriticalThinking",
+      "topic": "作业与独立思考",
+      "layer": "中层",
+      "category": "品牌介绍及品牌背书",
+      "cta": "Book a free 1:1 session with Cuemath. Link in bio.",
+      "cta_type": "免费试听",
+      "highlight": "将创始人使命和日常决策相连，把学数学的理由从背公式扩展到独立思考。",
+      "idea": "用真实任务说明Math与ELA的共同学习价值",
+      "action": "选择一道生活数学题或阅读判断题，拍出老师引导孩子说明依据的过程，结尾介绍试听。",
+      "learning": "理念内容需要真实课堂或任务补充，才能让家长看见个性化帮助，而非只听抽象能力口号。",
+      "selling_points": "推理、解决陌生问题、免费一对一",
+      "style": "品牌理念（据配文）",
+      "translation": "孩子未必会用到学校里学过的每个公式，但推理、解决陌生问题和作出判断的能力会伴随生活。创始人希望每个孩子都能熟练使用数学语言。主页链接可预约免费一对一体验。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/cuemath_usa/reel/DhBF-DGwpZe/",
+      "format": "Reel",
+      "followers": 2352,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "412",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "中层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhA8zsRksMp",
+      "brand": "eTutorWorld",
+      "account": "etw_etutorworld",
+      "published_at": "2026-12-16T15:42:32Z",
+      "views": 434,
+      "likes": 5,
+      "title": "两位数乘11，怎么口算？",
+      "summary": "文案拆解两位数乘11的口算步骤和进位情况，让用户回答57×11，最后连接真人一对一免费试听。",
+      "caption": "Wait… you can multiply ANY 2-digit number by 11 in your head? 🤯\n\nHere's the trick:\n1️⃣ Split the digits → 4 _ 3\n2️⃣ Add them → 4 + 3 = 7\n3️⃣ Put the sum in the middle → 473 ✅\n\nIf the sum is 10 or more, keep the last digit and carry the 1 👉 86 × 11 = 946\n\n🧠 YOUR TURN: What's 57 × 11? Drop your answer below 👇 (no calculators! 😉)\n\n📌 Save this for your next math test & share it with a friend who still uses a calculator for everything.\n\nWant math to finally click? Get 1:1 online tutoring with expert human tutors at eTutorWorld. Book a FREE trial class 👉 link in bio\n\n#mathtricks #mentalmath #mathhacks #multiplication #mathisfun",
+      "topic": "数学趣味挑战",
+      "layer": "上层",
+      "category": "数学知识及趣味挑战",
+      "cta": "Book a FREE trial class 👉 link in bio",
+      "cta_type": "免费试听",
+      "highlight": "给出可立刻尝试的口算方法及进位例外，再布置一道练习题让用户参与。",
+      "idea": "做带原理解释的分年级口算挑战",
+      "action": "真人老师讲一个口算方法，同时说明为什么成立，再邀请评论作答及适合年级的试听。",
+      "learning": "可借鉴“方法—例外—练习”的内容顺序，避免只展示技巧而不解释理解过程。",
+      "selling_points": "真人导师、一对一、免费试听",
+      "style": "口算教学（据配文）",
+      "translation": "两位数乘11可以口算：把十位与个位分开，把两位数字之和放在中间；和大于等于10时需要进位。试试57×11，在评论区作答，收藏并分享。文案最后邀请预约真人一对一免费试听。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/etw_etutorworld/reel/DhA8zsRksMp/",
+      "format": "Reel",
+      "followers": 2052,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "434",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "上层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhGFE-sDqtl",
+      "brand": "eTutorWorld",
+      "account": "etw_etutorworld",
+      "published_at": "2026-12-18T15:31:02Z",
+      "views": 1681,
+      "likes": 25,
+      "title": "两个未知数一个方程，能不能直接求结果？",
+      "summary": "以SAT题目中的两个未知数设悬念，宣传五秒捷径，要求用户先评论再看答案，CTA为关注更多SAT技巧；仅据配文。",
+      "caption": "Two unknowns. One equation. Can you still solve it? 🤔\n\nMost students waste time trying to find x and y. Watch till the end for the 5-second shortcut that skips all that! ⏱️\n\nSpot the trick and save time on the Digital SAT.\n\nDrop your answer in the comments before the reveal! 👇\nFollow @etutorworld for more SAT tips 📚\n\n#SAT #DigitalSAT #SATMath #SATPrep #SATTips",
+      "topic": "数学趣味挑战",
+      "layer": "上层",
+      "category": "数学知识及趣味挑战",
+      "cta": "Follow @etutorworld for more SAT tips 📚",
+      "cta_type": "关注账号",
+      "highlight": "用“看似条件不足也能解”的问题制造悬念，先引导作答，再邀请关注后续技巧。",
+      "idea": "用目标年级的常见误区设计数学挑战",
+      "action": "将SAT题替换成Grades 1–9适配题目，由真人老师解释思路，观察有内容的答题评论。",
+      "learning": "可借鉴悬念和先答后讲的结构；SAT人群和难度不能直接照搬到低年级家庭。",
+      "selling_points": "SAT解题技巧",
+      "style": "题目挑战（据配文）",
+      "translation": "两个未知数，一个方程，仍能求结果吗？文案称可用五秒捷径避免分别求x和y，邀请先评论答案再看讲解，并关注更多SAT技巧。（未复核视频中的具体算法。）",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/etw_etutorworld/reel/DhGFE-sDqtl/",
+      "format": "Reel",
+      "followers": 2052,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "1681",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "上层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhLTa7wj4qx",
+      "brand": "eTutorWorld",
+      "account": "etw_etutorworld",
+      "published_at": "2026-12-20T16:12:37Z",
+      "views": 96,
+      "likes": 2,
+      "title": "《沙丘》的沙漠星球可能存在吗？",
+      "summary": "用《沙丘》的Arrakis引出行星失去海洋及系外行星问题，文案预告选择题互动，连接趣味科学一对一辅导；仅据配文。",
+      "caption": "Is Dune's desert planet Arrakis actually possible? 🏜️🪐\n\nScientists say dry, ocean-less planets might be more common than you think. In this reel:\n🔥 How a planet loses its entire ocean\n🔭 How astronomers find planets around other stars\n🧠 A quick quiz at the end. Can you get it right?\n\n👇 Comment your answer: A, B or C?\n\nCurious kids learn faster with a tutor who makes science fun. 1:1 live online tutoring with eTutorWorld. Link in bio! 🔗\n\n#Dune #Arrakis #DesertPlanet #ScienceReels #Exoplanets",
+      "topic": "跨学科趣味知识",
+      "layer": "上层",
+      "category": "其他",
+      "cta": "Comment your answer: A, B or C?",
+      "cta_type": "评论互动",
+      "highlight": "先用影视设定提出科学问题，再用选择题承接参与，让趣味选题自然连接学科辅导。",
+      "idea": "把熟悉故事变成Math或ELA提问",
+      "action": "选适合目标年级的故事，用阅读证据判断或数学估算做互动，避免将科学服务作为TomoRise现有产品宣传。",
+      "learning": "可迁移的是从兴趣进入问题的结构；eTutorWorld科学课程不属于TomoRise当前Math/ELA产品。",
+      "selling_points": "趣味科学、一对一在线辅导",
+      "style": "趣味科普（据配文）",
+      "translation": "《沙丘》中的沙漠星球Arrakis可能存在吗？文案提出星球失去海洋、寻找系外行星的问题，并邀请用A/B/C答题，最后介绍一对一趣味科学辅导。（科学说法及视频讲解未独立核验。）",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/etw_etutorworld/reel/DhLTa7wj4qx/",
+      "format": "Reel",
+      "followers": 2052,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "96",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "上层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DhBjBQPA80a",
+      "brand": "Varsity Tutors",
+      "account": "varsitytutors",
+      "published_at": "2026-12-16T21:18:34Z",
+      "views": 1495,
+      "likes": 59,
+      "title": "追着月影飞，把日食变成线性函数题",
+      "summary": "以1973年协和飞机追日食的故事设题，用简化速度模型连接SAT线性函数，评论ECLIPSE领取五题测验；品牌明确称3D与AI重现。",
+      "caption": "How do you turn 7 minutes of darkness into 74? Fly with the Moon’s shadow.\n\nIn 1973, scientists watched a total solar eclipse through windows cut into Concorde’s roof. Try the chase yourself: in our simplified model, the shadow’s back edge starts 160 miles behind the plane and gains 130 miles every hour. Where do the two lines meet?\n\nComment ECLIPSE for the free 5-question SAT Math quiz.\n\nRecreated with 3D animation and AI imagery, not archival footage. Sources and credits in the first comment.\n\n#Concorde #SolarEclipse #SATMath #LinearFunctions",
+      "topic": "跨学科趣味知识",
+      "layer": "上层",
+      "category": "数学知识及趣味挑战",
+      "cta": "Comment ECLIPSE for the free 5-question SAT Math quiz.",
+      "cta_type": "评论互动",
+      "highlight": "把真实事件改写成可计算的问题，并用评论关键词领取小测；配文主动说明AI重现而非历史影像。",
+      "idea": "用生活故事带出分年级数学或阅读小测",
+      "action": "用适龄故事设计一道数学建模或阅读证据题，配真人老师解释，再测试评论领小测与预约路径。",
+      "learning": "故事到问题再到低门槛领取的路径值得测试；不能据AI画面或播放数推断真实课堂与购买意愿。",
+      "selling_points": "SAT数学小测、线性函数",
+      "style": "3D/AI重现（品牌配文披露）",
+      "translation": "怎样把7分钟日食延长到74分钟？配文讲述1973年协和飞机追逐月影，再用飞机与月影的简化相对速度模型设线性函数题。评论ECLIPSE可领取五题免费SAT数学小测。品牌称画面由3D与AI重现，非历史影像；未独立核验事件细节。",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/varsitytutors/reel/DhBjBQPA80a/",
+      "format": "Reel",
+      "followers": 44000,
+      "followers_approx": true,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "creator": null,
+      "views_raw": "1495",
+      "views_approx": false,
+      "scope": "organic",
+      "collaboration": "品牌原创/未见商业披露",
+      "evidence": "既有已核官方账号的Reels列表和原帖；标题与内容分析据原始Caption。",
+      "suggested_layer": "上层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21",
+        "likes": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": null,
+        "comments": "未明确返回；不填0",
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    },
+    {
+      "id": "DWEj9sUDaN3",
+      "brand": "eTutorWorld",
+      "account": "creative_kara",
+      "published_at": "2026-03-19T15:42:54Z",
+      "views": 42500,
+      "views_raw": "42.5K（Modash）",
+      "views_approx": true,
+      "likes": null,
+      "comments": 51,
+      "scope": "kol",
+      "creator": "creative_kara",
+      "title": "忙碌家庭怎样把一对一学习排进日程",
+      "summary": "NJ/NY亲子达人从作业冲突和日程紧张切入，介绍居家一对一、个性化与灵活安排，使用KARA10优惠码；原帖显示eTutorWorld赞助及#ad。",
+      "caption": "✨ Homework battles? We’ve BEEN there.\nBetween activities, family time, and just everyday life… sitting down for extra learning isn’t always easy.\nThat’s why we started using eTutorWorld — and it’s been a game-changer 🙌\n✔️ One-on-one personalized tutoring\n✔️ Right from home (no rushing around!)\n✔️ Fits into our schedule so we still get to LIVE our life\nAnd the best part? You can actually see your child’s progress and confidence grow after every session 💻📚\nLess stress, better grades, happier kids 💕\nIf you’re a busy parent like me… this is 100% worth trying. Use code KARA10 For 10% off .\n#eTutorWorld #MomLifeHacks #NJMom #BusyMomLife #ad MomApproved ParentingWins HomeworkHelp KidsLearning FamilyLife MomContentCreator LifeMadeEasier WorkingMomLife SmartKids Ad",
+      "topic": "家长推荐",
+      "layer": "中层",
+      "category": "KOL推荐及UGC",
+      "cta": "Use code KARA10 For 10% off .",
+      "cta_type": "优惠及折扣",
+      "promo_code": "KARA10",
+      "collaboration": "已确认商业合作",
+      "evidence": "Modash Mentions @etw_etutorworld→Kara→Last 12 months→eTutorWorld，原帖明确赞助方etw_etutorworld、#ad及KARA10。Collab共作者仍计同一平台帖子一次。",
+      "highlight": "把在家上课和灵活排课放进忙碌家庭的日常安排，再用专属折扣码给出明确下一步。",
+      "idea": "让家长达人解释真实试课如何融入家庭日程",
+      "action": "选择受众质量通过复核的北美亲子达人，展示试课安排和导师反馈；记录预约、到课及有效问题。",
+      "learning": "可参考家庭日程与试听体验的植入；此达人Modash估计虚假粉丝51.77%，应先查受众质量，不能因约4.25万播放直接推荐。",
+      "selling_points": "个性化一对一、居家、灵活排课",
+      "style": "亲子体验推荐（据配文）",
+      "translation": "作业冲突、活动和家庭生活让额外学习难安排。配文介绍eTutorWorld个性化一对一、居家学习与灵活时间，并声称看到进步与信心变化。使用KARA10享九折。#ad（成果为达人营销说法，未独立核验。）",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/creative_kara/reel/DWEj9sUDaN3/",
+      "format": "Reel",
+      "followers": 4147,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-21",
+      "observed_on": "2026-12-21",
+      "thumbnail": null,
+      "shares": null,
+      "saves": null,
+      "suggested_layer": "中层",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
+      "metrics_note": "Views=Modash 42.5K舍入快照，供应商原始采集时间未知；本次2026-12-21读取。Comments=原帖51；Likes隐藏。Followers=Instagram主页4147，均非发布时值。自然/付费流量未知。",
+      "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
+      "metric_observed_on": {
+        "views": "2026-12-21读取；供应商原始采集时间未知",
+        "comments": "2026-12-21"
+      },
+      "missing_reasons": {
+        "views": null,
+        "likes": "未明确返回；不填0",
+        "comments": null,
+        "shares": "未明确返回；不填0",
+        "saves": "非公开字段"
+      }
+    }
+  ],
+  "post_updates": {
+    "Instagram:Dg3Ul6ph6b4": {
+      "views": 3661,
+      "views_raw": "3661",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 3394,
+          "views_raw": "3394",
+          "views_approx": false,
+          "likes": null,
+          "comments": 3,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:DgyOdQfIgfv": {
+      "views": 848,
+      "views_raw": "848",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 728,
+          "views_raw": "728",
+          "views_approx": false,
+          "likes": null,
+          "comments": 1,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:DgddjCaI6tu": {
+      "views": 2084,
+      "views_raw": "2084",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 2068,
+          "views_raw": "2068",
+          "views_approx": false,
+          "likes": null,
+          "comments": 0,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:Dg76fk3N8XG": {
+      "views": 193,
+      "views_raw": "193",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 149,
+          "views_raw": "149",
+          "views_approx": false,
+          "likes": 2,
+          "comments": 0,
+          "shares": null,
+          "followers": 1858,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:Dg7x9qNiV0o": {
+      "views": 59,
+      "views_raw": "59",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 51,
+          "views_raw": "51",
+          "views_approx": false,
+          "likes": 1,
+          "comments": 0,
+          "shares": null,
+          "followers": 2044,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:Dg5auPlFW9P": {
+      "views": 514,
+      "views_raw": "514",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 453,
+          "views_raw": "453",
+          "views_approx": false,
+          "likes": 2,
+          "comments": 0,
+          "shares": null,
+          "followers": 2044,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:Dg0FshZkVyA": {
+      "views": 300,
+      "views_raw": "300",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 287,
+          "views_raw": "287",
+          "views_approx": false,
+          "likes": 6,
+          "comments": 1,
+          "shares": 1,
+          "followers": 2044,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "shares": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:DgxqHxMJPDJ": {
+      "views": 12000,
+      "views_raw": "1.2万",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 11000,
+          "views_raw": "1.1万",
+          "views_approx": true,
+          "likes": 192,
+          "comments": 20,
+          "shares": 23,
+          "followers": 64000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "shares": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:DgsQireNH6x": {
+      "views": 2206,
+      "views_raw": "2206",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 2096,
+          "views_raw": "2096",
+          "views_approx": false,
+          "likes": 50,
+          "comments": 44,
+          "shares": 19,
+          "followers": 12000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "shares": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    },
+    "Instagram:DfnyVJBjnZp": {
+      "views": 1545,
+      "views_raw": "1545",
+      "observed_on": "2026-12-21",
+      "metric_history": [
+        {
+          "observed_on": "2026-12-16",
+          "views": 1498,
+          "views_raw": "1498",
+          "views_approx": false,
+          "likes": 3,
+          "comments": 1,
+          "shares": null,
+          "followers": 44000,
+          "followers_observed_on": "2026-12-16"
+        }
+      ],
+      "metric_observed_on": {
+        "likes": "2026-12-16",
+        "comments": "2026-12-16",
+        "views": "2026-12-21"
+      },
+      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+    }
+  },
+  "accounts": [
+    {
+      "id": "a0",
+      "brand": "Brighterly",
+      "platform": "Instagram",
+      "handle": "brighterly_",
+      "url": "https://www.instagram.com/brighterly_/",
+      "market": "global_na_relevant",
+      "level": "A",
+      "followers": 49000,
+      "followers_raw": "4.9万",
+      "followers_approx": true,
+      "observed_on": "2026-12-21",
+      "evidence": "官网页脚直接链接此Instagram主页；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。",
+      "reason": "获取稳定ID；测试Business Discovery字段和90天分页",
+      "history": [
+        {
+          "followers": 49000,
+          "followers_raw": "4.9万",
+          "followers_approx": true,
+          "observed_on": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "brand": "Cuemath",
+      "platform": "Instagram",
+      "handle": "cuemath_usa",
+      "url": "https://www.instagram.com/cuemath_usa/",
+      "market": "us_positioned",
+      "level": "B",
+      "followers": 2352,
+      "followers_raw": "2352",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "evidence": "名称Cuemath🇺🇸；主页指向trial.cuemath.com/swipe-math-eval-tutoring，含utm_medium=cuemathusa；未完成官网反向关联；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。",
+      "reason": "优先取得官网/已确认官号关联证据；区域身份与实际受众地区分开",
+      "history": [
+        {
+          "followers": 1858,
+          "followers_raw": "1858",
+          "followers_approx": false,
+          "observed_on": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "brand": "eTutorWorld",
+      "platform": "Instagram",
+      "handle": "etw_etutorworld",
+      "url": "https://www.instagram.com/etw_etutorworld/",
+      "market": "us_relevant",
+      "level": "B",
+      "followers": 2052,
+      "followers_raw": "2052",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "evidence": "eTutorWorld | K-12 Tutoring & Test Prep；Live 1:1；Trusted by US families since 2008；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。",
+      "reason": "补官网反向关联；验证专业账号及Business Discovery返回",
+      "history": [
+        {
+          "followers": 2044,
+          "followers_raw": "2044",
+          "followers_approx": false,
+          "observed_on": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "brand": "Varsity Tutors",
+      "platform": "Instagram",
+      "handle": "varsitytutors",
+      "url": "https://www.instagram.com/varsitytutors/",
+      "market": "us_relevant",
+      "level": "B",
+      "followers": 44000,
+      "followers_raw": "4.4万",
+      "followers_approx": true,
+      "observed_on": "2026-12-21",
+      "evidence": "品牌名及3000+ subjects定位，主页品牌官网外链；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。",
+      "reason": "官网当前HTTP访问失败，待补官网反向关联；测试Meta接口",
+      "history": [
+        {
+          "followers": 44000,
+          "followers_raw": "4.4万",
+          "followers_approx": true,
+          "observed_on": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "creators": [
+    {
+      "id": "creative_kara",
+      "name": "Kara | NJ/NY Family + Mom Creator",
+      "handle": "creative_kara",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/creative_kara/",
+      "followers": 4147,
+      "followers_raw": "4147",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "category": "Parenting / Mom Influencer",
+      "brands": [
+        "eTutorWorld"
+      ],
+      "status": "已确认商业合作",
+      "source": "Modash年度合作档案 + Instagram赞助原帖及达人主页",
+      "location": "New York City, New York, United States（Modash）",
+      "audience_us": 66.263,
+      "fake": 51.7664,
+      "audience_demographics": "Modash估计：女性70.54%；25–34岁49.90%，35–44岁12.85%；本次读取2026-12-21，模型快照非实时普查。",
+      "fit": "NJ/NY亲子家庭主题与居家学习安排相关；但Modash估计Fake Followers 51.77%，需优先核验受众质量和孩子年级，暂不直接推荐合作。"
+    }
+  ],
+  "meta": {
+    "cutoff": "2026-12-21",
+    "timezone": "Asia/Shanghai",
+    "title": "Tomorise Radar",
+    "version": "0.4-weekly-2026-12-21",
+    "collection": "Instagram已登录公开内容定向核验 + Modash年度回溯；非90/365天全量",
+    "analysis": "Caption初判，不替代视频/语音分析",
+    "sources": [
+      "Instagram官方主页、Reels标签页和原帖",
+      "Modash公开Parenting目录",
+      "Modash已登录Collaboration activity / Last 12 months"
+    ],
+    "automation": "每周一09:00（Asia/Shanghai）公开数据核查；调度状态以实际自动化配置为准",
+    "update_history": [
+      {
+        "date": "2026-12-16",
+        "status": "初始公开定向核验；非全量",
+        "posts": 11,
+        "sources": "Instagram原帖与Reels；Modash公开目录"
+      },
+      {
+        "date": "2026-12-16",
+        "status": "年度回溯新增6条Cuemath Reel；2条原帖确认、4条供应商疑似；2条Story单列",
+        "posts": 17,
+        "sources": "Modash达人年度档案 + Instagram #ad原帖"
+      },
+      {
+        "date": "2026-12-21",
+        "status": "周更新完成采集：新增9条官号内容及1条3月历史确认合作；更新10条旧帖Views、4个官号粉丝。其他指标未取得时保留历史或N/A。",
+        "posts": 27,
+        "new_organic": 9,
+        "new_kol": 1,
+        "updated_post_views": 10,
+        "new_creators": 1,
+        "sources": "Instagram四品牌主页/Reels/原帖；Modash Last 12 months→eTutorWorld→Kara原帖",
+        "limitations": "非全量；Caption-only；本次其他平台逐帖更新未完成；旧赞评快照不冒充新采集。"
+      }
+    ],
+    "coverage": {
+      "posts": 27,
+      "organic": 18,
+      "kol": 9,
+      "creators": 5,
+      "confirmed_kol": 5,
+      "suspected_kol": 4,
+      "completeness": "部分定向样本，全量覆盖率未知",
+      "content_analysis": "Caption-only",
+      "platforms_with_posts": [
+        "Instagram"
+      ]
+    }
+  },
+  "annual_audit": {
+    "start": "2025-12-17",
+    "end": "2026-12-16",
+    "source": "Modash已登录界面；Discovery历史提及、品牌合作筛选及达人Last 12 months档案",
+    "status": "年度回溯进行中，非一年全量",
+    "brand_mentions": "四品牌账号及文字词，All time，当前返回0条；不代表没有合作。",
+    "queries": [
+      {
+        "brand": "Brighterly",
+        "mentions_profiles": 6,
+        "collab_index": "品牌筛选Nothing found；drroseann近12个月档案未见Brighterly"
+      },
+      {
+        "brand": "Cuemath",
+        "mentions_profiles": 116,
+        "collab_index": "全站品牌筛选Nothing found；Ana USA年度档案7条（5 Reel+2 Story），Sara档案1条Reel。6 Reel入库，其中2条原帖确认、4条供应商疑似。"
+      },
+      {
+        "brand": "Varsity Tutors",
+        "mentions_profiles": 127,
+        "collab_profiles": 58,
+        "collab_index": "58为历史档案匹配，未经逐条日期筛选；ourdarlingchaos年度档案未见Varsity Tutors，不能计入年度合作"
+      },
+      {
+        "brand": "eTutorWorld",
+        "mentions_profiles": null,
+        "collab_index": "品牌合作索引Nothing found，@etw_etutorworld未找到实体；可直接追踪账号，非无合作证据"
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-21",
+        "start": "2025-12-22",
+        "end": "2026-12-21",
+        "source": "Modash Discovery Mentions + Last 12 months + Instagram原帖",
+        "queries": [
+          {
+            "brand": "Brighterly",
+            "mentions_profiles": 6,
+            "result": "drroseann年度合作筛选未找到Brighterly；不代表没有合作"
+          },
+          {
+            "brand": "Cuemath",
+            "mentions_profiles": 118,
+            "result": "历史提及档案数；未逐条年度核验，不计合作人数"
+          },
+          {
+            "brand": "eTutorWorld",
+            "mentions_profiles": 3,
+            "result": "creative_kara年度档案找到1条2026-03-19 Reel；原帖赞助方、#ad及KARA10确认。lunabalunaxo出现在同一Collab，不重复计帖；其他作者是否独立签约未知"
+          }
+        ],
+        "added_posts": [
+          "DWEj9sUDaN3"
+        ],
+        "gaps": "Varsity Tutors年度扩展本次未完成；年度记录仍非全量。"
+      }
+    ]
+  }
+}
