@@ -1,0 +1,76 @@
+name: TomoRise DingTalk weekly report
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "Send the selected complete-week report to DingTalk"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tomorise-dingtalk-weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out TomoRise report archive
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Determine previous complete week
+        id: period
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo('Asia/Shanghai')).date()
+          end = today - timedelta(days=today.weekday() + 1)
+          start = end - timedelta(days=6)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'key={start}_{end}', file=output)
+          PY
+
+      - name: Restore successful delivery marker
+        uses: actions/cache/restore@v4
+        with:
+          path: .delivery-state
+          key: tomorise-dingtalk-v1-${{ steps.period.outputs.key }}
+
+      - name: Validate reviewed report and optionally send
+        env:
+          DING_WEBHOOK_3: ${{ secrets.DING_WEBHOOK_3 }}
+          DING_SECRET_3: ${{ secrets.DING_SECRET_3 }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.send }}" = "true" ]; then
+            python tomorise_dingtalk_weekly.py --root . --preview /tmp/tomorise-weekly.md --send
+          else
+            python tomorise_dingtalk_weekly.py --root . --preview /tmp/tomorise-weekly.md --check-config
+          fi
+
+      - name: Save successful delivery marker
+        if: github.event_name == 'schedule' || inputs.send
+        uses: actions/cache/save@v4
+        with:
+          path: .delivery-state
+          key: tomorise-dingtalk-v1-${{ steps.period.outputs.key }}
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tomorise-weekly-report-preview
+          path: /tmp/tomorise-weekly.md
