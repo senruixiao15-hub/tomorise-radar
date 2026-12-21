@@ -394,7 +394,7 @@ ui.banner(page_name)
 month,start,end,period_label=ui.periods(CUTOFF)
 with st.sidebar:
     st.divider()
-    brands=st.multiselect('品牌',[b['name'] for b in DATA['brands']],key='radar_brands',placeholder='全部4家品牌')
+    brands=st.multiselect('品牌',[b['name'] for b in DATA['brands']],key='radar_brands',placeholder=f'全部{len(DATA["brands"])}家品牌')
     platform=st.selectbox('平台',['全部','Instagram','Facebook','TikTok','YouTube'],key='radar_platform')
     query=st.text_input('搜索内容 / 账号 / CTA',key='radar_query').strip()
     st.caption('全页面共享品牌、平台、月份和关键词。月内分类筛选同步用于本页表现与榜单。')

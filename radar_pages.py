@@ -44,6 +44,9 @@ class Dashboard:
         for tab,name in zip(st.tabs(self.brands),self.brands):
             with tab:
                 brand=next(b for b in self.data['brands'] if b['name']==name);st.caption(brand['position']+' · '+brand['points'])
+                if brand.get('monitoring_note'):
+                    st.markdown(f'[官网]({brand["site"]}) · [主体核验]({brand["identity_source"]})')
+                    st.caption(brand['monitoring_note'])
                 g=[p for p in self.ps if p['brand']==name];a=[p for p in g if p['scope']=='organic'];b=[p for p in g if p['scope']=='kol']
                 st.markdown('**社媒营销重点**  '+(c.common(a,'topic') if a else '本期尚未收录'))
                 st.markdown('**KOL营销重点**  '+(c.common(b,'creator_category')+'；内容涉及'+c.common(b,'topic') if b else '本期尚未发现可引用合作'))

@@ -1,6 +1,6 @@
 {
   "base_sha256": "8570e0f90324815fe9a214fc6330490ad62256dacc0ce2efd7686eebd95cac89",
-  "materialized_sha256": "fe4884bfbc9b137a9abb23c4c4b438cd54845ac9317e63b6ed199fd53c5d2a32",
+  "materialized_sha256": "6a9c6c417403f7e592e6592d87847555278a97fc48e52ae0262063c2197b6ceb",
   "base_commit": "d9e7d0a1de080117dcc01cac6d0cee6fa809a962",
   "observed_on": "2026-12-21",
   "new_posts": [
@@ -920,6 +920,74 @@
           "observed_on": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "k12-instagram",
+      "brand": "K12",
+      "platform": "Instagram",
+      "handle": "",
+      "name": "未确认官方账号",
+      "url": null,
+      "market": "待核验",
+      "level": "C",
+      "followers": null,
+      "followers_raw": "N/A",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "evidence": "官网首页、服务条款和注册落地页未提供该平台链接；精确域名公开检索未取得可归属账号。不等于品牌没有账号。",
+      "reason": "未确认官方归属，不计入官号表现；未确认商业合作，不计入KOL规模",
+      "reference_url": "https://k12-school.com/"
+    },
+    {
+      "id": "k12-facebook",
+      "brand": "K12",
+      "platform": "Facebook",
+      "handle": "61592587299288",
+      "name": "Online Math & Reading for K-12",
+      "url": "https://www.facebook.com/profile.php?id=61592587299288",
+      "market": "未确认受众地区；不能由英文内容推断北美受众",
+      "level": "C",
+      "followers": 6700,
+      "followers_raw": "6.7K（候选页）",
+      "followers_approx": true,
+      "observed_on": "2026-12-21",
+      "evidence": "Google精确域名检索发现原帖122128663179419576，配文及链接预览提及LAND.K12-SCHOOL.COM。主页类别Grocery Store，About未列品牌官网或Bright Track Corp.，官网未反链；仅域名关联，官方归属未确认。",
+      "reason": "未确认官方归属，不计入官号表现；未确认商业合作，不计入KOL规模",
+      "reference_url": "https://www.facebook.com/61592587299288/posts/online-reading-program-with-a-real-teacher-your-child-learns-to-read-and-actuall/122128663179419576/"
+    },
+    {
+      "id": "k12-youtube",
+      "brand": "K12",
+      "platform": "YouTube",
+      "handle": "",
+      "name": "未确认官方账号",
+      "url": null,
+      "market": "待核验",
+      "level": "C",
+      "followers": null,
+      "followers_raw": "N/A",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "evidence": "官网首页、服务条款和注册落地页未提供该平台链接；精确域名公开检索未取得可归属账号。不等于品牌没有账号。",
+      "reason": "未确认官方归属，不计入官号表现；未确认商业合作，不计入KOL规模",
+      "reference_url": "https://k12-school.com/"
+    },
+    {
+      "id": "k12-tiktok",
+      "brand": "K12",
+      "platform": "TikTok",
+      "handle": "",
+      "name": "未确认官方账号",
+      "url": null,
+      "market": "待核验",
+      "level": "C",
+      "followers": null,
+      "followers_raw": "N/A",
+      "followers_approx": false,
+      "observed_on": "2026-12-21",
+      "evidence": "官网首页、服务条款和注册落地页未提供该平台链接；精确域名公开检索未取得可归属账号。不等于品牌没有账号。",
+      "reason": "未确认官方归属，不计入官号表现；未确认商业合作，不计入KOL规模",
+      "reference_url": "https://k12-school.com/"
     }
   ],
   "creators": [
@@ -950,13 +1018,15 @@
     "cutoff": "2026-12-21",
     "timezone": "Asia/Shanghai",
     "title": "Tomorise Radar",
-    "version": "0.4-weekly-2026-12-21",
+    "version": "0.4-k12-2026-12-21",
     "collection": "Instagram已登录公开内容定向核验 + Modash年度回溯；非90/365天全量",
     "analysis": "Caption初判，不替代视频/语音分析",
     "sources": [
       "Instagram官方主页、Reels标签页和原帖",
       "Modash公开Parenting目录",
-      "Modash已登录Collaboration activity / Last 12 months"
+      "Modash已登录Collaboration activity / Last 12 months",
+      "K12 School官网及Terms of Service（主体自述核验）",
+      "Facebook域名关联候选；Modash精确域名检索（非已确认官号/合作）"
     ],
     "automation": "每周一09:00（Asia/Shanghai）公开数据核查；调度状态以实际自动化配置为准",
     "update_history": [
@@ -982,6 +1052,15 @@
         "new_creators": 1,
         "sources": "Instagram四品牌主页/Reels/原帖；Modash Last 12 months→eTutorWorld→Kara原帖",
         "limitations": "非全量；Caption-only；本次其他平台逐帖更新未完成；旧赞评快照不冒充新采集。"
+      },
+      {
+        "date": "2026-12-21",
+        "status": "新增K12监测品牌；官网主体已核，社媒归属待核。保留1条Facebook候选原帖与Modash域名无结果记录，不计官号或合作。",
+        "posts": 27,
+        "new_organic": 0,
+        "new_kol": 0,
+        "sources": "k12-school.com/terms-of-service、Facebook原帖、Modash精确域名",
+        "limitations": "90天官号与365天合作初始化受账号归属未确认限制；非实际零发布/零合作。"
       }
     ],
     "coverage": {
@@ -995,6 +1074,10 @@
       "content_analysis": "Caption-only",
       "platforms_with_posts": [
         "Instagram"
+      ],
+      "brands": 5,
+      "pending_account_verification": [
+        "K12"
       ]
     }
   },
@@ -1054,7 +1137,124 @@
           "DWEj9sUDaN3"
         ],
         "gaps": "Varsity Tutors年度扩展本次未完成；年度记录仍非全量。"
+      },
+      {
+        "date": "2026-12-21",
+        "brand": "K12",
+        "audit": {
+          "brand": "K12",
+          "observed_on": "2026-12-21",
+          "identity": {
+            "display_name": "K12 School",
+            "website": "https://k12-school.com/",
+            "operator_as_stated": "Bright Track Corp.",
+            "source": "https://k12-school.com/terms-of-service",
+            "source_effective_date": "2026-12-08",
+            "verification": "官网自述主体，非独立工商认证",
+            "positioning": "K–12真人一对一数学与阅读/写作辅导，非已核验全日制学历网校",
+            "target": "父母/法定监护人开账号，K–12学生；美元定价及美国州标准",
+            "differences": "与TomoRise重叠于Math/ELA真人一对一；范围延伸至K及Grades10–12与SAT/ACT。固定导师、AI摘要、每月导师反馈、每课17.70美元起均仅为K12官网主张，不直接移植为TomoRise承诺。"
+          },
+          "requested_windows": {
+            "organic_start": "2026-09-23",
+            "organic_end": "2026-12-21",
+            "recent_start": "2026-12-15",
+            "recent_end": "2026-12-21",
+            "kol_start": "2025-12-22",
+            "kol_end": "2026-12-21"
+          },
+          "result": {
+            "confirmed_official_accounts": 0,
+            "verified_organic_posts_added": 0,
+            "verified_kol_posts_added": 0,
+            "candidate_pages": 1,
+            "candidate_posts_reviewed": 1,
+            "coverage": "未完成90/365天初始化；未核验归属的原帖不入正式统计，不能解释为实际零发布或零合作"
+          },
+          "platforms": {
+            "Instagram": "未确认官方账号",
+            "Facebook": "1个域名关联候选，官方归属待核验",
+            "YouTube": "未确认官方账号",
+            "TikTok": "未确认官方账号"
+          },
+          "candidate_post": {
+            "id": "122128663179419576",
+            "platform": "Facebook",
+            "url": "https://www.facebook.com/61592587299288/posts/online-reading-program-with-a-real-teacher-your-child-learns-to-read-and-actuall/122128663179419576/",
+            "profile_url": "https://www.facebook.com/profile.php?id=61592587299288",
+            "published_at": null,
+            "published_date_note": "搜索摘要约1周前，原帖未获得可用精确日期，不归入自然周统计",
+            "caption": "Online reading program with a real teacher 📚\nYour child learns to read and actually understand what they read ✨\n▪️ A teacher works with your child alone, not in a group 👩‍🏫\n▪️ Lessons are built around your child's level 🎯\n▪️ You get a report after each class 📈\n▪️ We help with reading homework ✍️\n▪️ Classes are fun, so kids don't fight about them 🎲\n▪️ You don't have to sit with them every evening 🍵",
+            "summary": "配文从读懂而非只读字切入，列出真人一对一、按水平上课、课后报告和阅读作业帮助，以减轻家长晚间陪学负担。仅配文核验，不描述未看过的视频。",
+            "hook": "Online reading program with a real teacher",
+            "cta": null,
+            "cta_note": "搜索摘要显示BOOK NOW，但原帖文字控件未独立核验该按钮，不入库为确定CTA",
+            "landing_domain": "land.k12-school.com",
+            "likes": 1,
+            "comments": 0,
+            "metric_note": "原帖Like:1 person；No comments yet。仅保存候选观测，不计正式互动率。",
+            "views": null,
+            "shares": null,
+            "followers": 6700,
+            "followers_approx": true,
+            "observed_on": "2026-12-21",
+            "collaboration_type": "无法判断",
+            "excluded_reason": "账号官方归属和发布日期未确认，无商业合作证据。"
+          },
+          "excluded_namesakes": [
+            {
+              "url": "https://www.instagram.com/k12schools/",
+              "evidence": "主页自述Cambridge Affiliated Online School，并链接www.k12onlineschools.com；与指定官网无已核关联，排除。"
+            },
+            {
+              "url": "https://www.k12.com/",
+              "evidence": "搜索出现的k12learn、StrideK12、YouTube/c/k12为另一域名的全日制网校线索，不用作指定品牌数据。"
+            },
+            {
+              "url": "https://americank12school.com/",
+              "evidence": "独立域名American K12 School，无指定官网归属证据，不混入。"
+            }
+          ],
+          "modash": {
+            "source": "https://marketer.modash.io/brand-mentions/content",
+            "keyword": "k12-school.com",
+            "tracking_saved": true,
+            "filter": "All time + Captions: k12-school.com；全部平台，Account type Creator+2",
+            "returned_posts": 0,
+            "returned_creators": 0,
+            "limitation": "新加关键词的供应商可用索引，不是全年全量；无已确认handle，未做同名K12宽泛匹配。现有4品牌账号及关键词保留；检索时间恢复Last30days。"
+          },
+          "next_step": "继续按官网域名、主体与原帖注册链接核验账号；官号或达人身份、发布日期与合作证据确认后，复用现有posts/creators字段入库，自动参与筛选、报告、榜单及推荐。",
+          "website_observations": [
+            {
+              "finding": "用固定导师、课后摘要及月度反馈解释家长如何了解学习进展",
+              "source": "https://k12-school.com/",
+              "source_type": "官网产品主张，非社媒表现",
+              "tomorise_test_hypothesis": "中层：用实际可交付的老师反馈样例解释学了什么、下一步练什么；不能声称TomoRise已有K12同款AI摘要。"
+            },
+            {
+              "finding": "先选年级和Math/Reading，再进入免费第一课预约",
+              "source": "https://land.k12-school.com/registration",
+              "source_type": "官网承接流程，未提交注册或购买",
+              "tomorise_test_hypothesis": "下层：测试年级+学科的试听入口，说明真实试听流程，验证完成率与到课而非将页面设计当转化结论。"
+            }
+          ]
+        }
       }
     ]
-  }
+  },
+  "brands": [
+    {
+      "name": "K12",
+      "initial": "K",
+      "color": "#49795d",
+      "site": "https://k12-school.com/",
+      "position": "K12 School · 真人1:1 Math / Reading & Writing",
+      "audience": "Kindergarten–Grade 12学生及家长；官网面向美国学段与州标准",
+      "points": "官网主张固定导师、美国州标准、课后AI摘要及每月导师反馈；主体Bright Track Corp.（据官网条款）",
+      "identity_source": "https://k12-school.com/terms-of-service",
+      "observed_on": "2026-12-21",
+      "monitoring_note": "已加入监测；4平台官号归属暂未确认，近90天官号/近365天合作尚无核验通过的入库帖。Facebook仅1条域名关联线索，隔离于候选记录。范围含K及10–12年级；SAT/ACT、AI摘要与价格均为官网说法，不等于TomoRise已有能力或效果。"
+    }
+  ]
 }

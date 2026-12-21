@@ -3,6 +3,18 @@
 正式看板：https://tomorise-radar.streamlit.app/  
 维护仓库：https://github.com/senruixiao15-hub/tomorise-radar
 
+## 2026-12-21 新增K12
+
+当前监测5个品牌：Brighterly、Cuemath、eTutorWorld、Varsity Tutors、K12。页面结构、绿色VI、维度、周一维护与钉钉推送流程均沿用原版。
+
+K12限定为 https://k12-school.com/ 的K12 School；官网条款自述运营主体Bright Track Corp.，提供K–12真人一对一Math及Reading/Writing。美国州标准、固定导师、课后AI摘要、月度导师反馈为官网主张，不当作实测教学成果；其K及10–12年级/SAT/ACT范围不能直接照搬到TomoRise Grades1–9。未与k12.com/Stride、k12onlineschools.com或American K12 School建立归属关系，相关同名账号不混入。
+
+本次官网与平台核验截至2026-12-21：**确认官号0个，正式新增官号帖0条、KOL帖0条；保留1条Facebook域名关联候选原帖**。这表示尚无核验通过的入库记录，不表示品牌没有账号、发布或合作，也不表示90/365天初始化成功。官网无四平台直链；Facebook候选页（ID61592587299288）虽有指向LAND.K12-SCHOOL.COM的内容，但页面类别Grocery Store、About缺少主体关联，官方归属与原帖精确日期均未确认，维持C级，见社媒“候选及未找到账号”和数据更新核验记录。Instagram/YouTube/TikTok未确认账号，不猜Handle或填造粉丝。
+
+Modash保留原四家账号与关键词，新增精确域名关键词k12-school.com；All time + Captions精确域名筛选显示0posts/0creators，仅代表供应商当前索引，非365天全量或实际无合作。候选原文、原帖、观测指标、排除同名依据及官网观察保存在data_update.json的annual_audit更新项。网站观察不冒充社媒帖子或已验证的北美家长偏好。
+
+五品牌共用data.json + data_update.json，增量加载器新增支持brands按name合并，兼容旧增量无brands字段；品牌筛选提示按数据数量生成。原27条帖子、5位达人、账号与全部历史报告保留。后续K12核验通过的posts/creators复用现有字段，自动参与筛选、图表、报告和内容推荐；钉钉仅在当周存在可引用案例时择优纳入，不强行凑案例。历史周报及首图保持原发布版本；新首图须从当前品牌库动态取列。
+
 ## 2026-12-21 周更新
 
 成功观测截止更新为2026-12-21，共27条真实帖子：18条官号、9条KOL（5确认、4疑似），5位合作达人。云端使用原有`data.json`加累计增量`data_update.json`，由`radar_store.py`核对版本后合并；本地`data.json`为相同的完整展开版本，加载器识别已展开文件并避免重复应用。新增9条官号内容及1条3月历史合作；10条旧帖更新Views，4个Instagram官号更新粉丝快照。新发现的Kara合作已由原帖赞助方、#ad及KARA10确认，按3月发布日期归档；不计作12月新合作。供应商受众估计提示质量疑点，暂不直接推荐合作。

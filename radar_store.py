@@ -30,9 +30,9 @@ def read_dataset(root):
             raise ValueError('增量包含重复帖子：' + key)
         records[key] = post
     merged['posts'] = list(records.values())
-    for collection, key_field in [('accounts', 'id'), ('creators', 'id')]:
+    for collection, key_field in [('brands', 'name'), ('accounts', 'id'), ('creators', 'id')]:
         items = {item[key_field]: item for item in merged[collection]}
-        for item in update[collection]:
+        for item in update.get(collection, []):
             items[item[key_field]] = item
         merged[collection] = list(items.values())
     merged['meta'] = update['meta']
