@@ -137,7 +137,7 @@ class Dashboard:
             recommendations.append([u.E(profile['name']),u.link(profile['url'],'查看账号'),u.E(p['creator_category']),u.fmt(p.get('followers')),u.E(p['idea']),u.E(profile['fit']),u.link(p['url'])])
         u.table(['达人','账号链接','达人类型','粉丝量','关注方向','推荐原因及待核验','参考视频'],recommendations[:5])
         st.caption(f'当前月份只有{min(5,len(recommendations))}位具备可引用内容且未触发已知受众质量疑点的研究对象，不凑3–5位。研究关注不等于合作推荐；高中SAT案例须先核验低年级家庭匹配。')
-        excluded=[p for p in ks if p.get('creator_profile',{}).get('fake',0)>30]
+        excluded=[p for p in ks if (p.get('creator_profile',{}).get('fake') or 0)>30]
         if excluded:
             with st.expander('暂不优先推荐的达人及原因'):
                 for creator in dict.fromkeys(p['creator'] for p in excluded):
