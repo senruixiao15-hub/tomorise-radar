@@ -1,12 +1,12 @@
-name: TomoRise DingTalk weekly report
+name: TomoRise DingTalk daily report
 
 on:
   schedule:
-    - cron: "0 2 * * 1"
+    - cron: '0 2 * * *'
   workflow_dispatch:
     inputs:
       send:
-        description: "Send the selected complete-week report to DingTalk"
+        description: Send yesterday's reviewed report to DingTalk
         required: true
         default: false
         type: boolean
@@ -15,62 +15,44 @@ permissions:
   contents: read
 
 concurrency:
-  group: tomorise-dingtalk-weekly
+  group: tomorise-dingtalk-daily
   cancel-in-progress: false
 
 jobs:
-  weekly-report:
+  daily-report:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check out TomoRise report archive
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-
-      - name: Determine previous complete week
+          python-version: '3.12'
+      - name: Yesterday in Beijing
         id: period
-        run: |
-          python - <<'PY'
-          import os
-          from datetime import datetime, timedelta
-          from zoneinfo import ZoneInfo
-          today = datetime.now(ZoneInfo('Asia/Shanghai')).date()
-          end = today - timedelta(days=today.weekday() + 1)
-          start = end - timedelta(days=6)
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
-              print(f'key={start}_{end}', file=output)
-          PY
-
-      - name: Restore successful delivery marker
-        uses: actions/cache/restore@v4
+        run: echo "day=$(TZ=Asia/Shanghai date -d yesterday +%F)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        id: marker
         with:
           path: .delivery-state
-          key: tomorise-dingtalk-v1-${{ steps.period.outputs.key }}
-
-      - name: Validate reviewed report and optionally send
+          key: tomorise-daily-${{ steps.period.outputs.day }}
+      - name: Verify daily bulletin and public image
+        if: steps.marker.outputs.cache-hit != 'true' || (inputs.send != true && github.event_name != 'schedule')
         env:
           DING_WEBHOOK_3: ${{ secrets.DING_WEBHOOK_3 }}
           DING_SECRET_3: ${{ secrets.DING_SECRET_3 }}
+          DAY: ${{ steps.period.outputs.day }}
+          SEND: ${{ github.event_name == 'schedule' || inputs.send }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.send }}" = "true" ]; then
-            python tomorise_dingtalk_weekly.py --root . --preview /tmp/tomorise-weekly.md --send
-          else
-            python tomorise_dingtalk_weekly.py --root . --preview /tmp/tomorise-weekly.md --check-config
-          fi
-
-      - name: Save successful delivery marker
-        if: github.event_name == 'schedule' || inputs.send
-        uses: actions/cache/save@v4
+          mode=--check-config
+          if [ "$SEND" = true ]; then mode=--send; fi
+          python tomorise_daily.py --day "$DAY" --preview /tmp/daily.md "$mode"
+      - uses: actions/cache/save@v4
+        if: steps.marker.outputs.cache-hit != 'true' && (github.event_name == 'schedule' || inputs.send)
         with:
           path: .delivery-state
-          key: tomorise-dingtalk-v1-${{ steps.period.outputs.key }}
-
-      - name: Upload preview artifact
-        uses: actions/upload-artifact@v4
+          key: tomorise-daily-${{ steps.period.outputs.day }}
+      - uses: actions/upload-artifact@v4
+        if: steps.marker.outputs.cache-hit != 'true' || (inputs.send != true && github.event_name != 'schedule')
         with:
-          name: tomorise-weekly-report-preview
-          path: /tmp/tomorise-weekly.md
+          name: tomorise-daily-preview
+          path: /tmp/daily.md
