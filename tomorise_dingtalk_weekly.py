@@ -83,10 +83,10 @@ def ding_url(webhook: str, secret: str) -> str:
     return f"{webhook}{separator}timestamp={timestamp}&sign={sign}"
 
 
-def send_markdown(webhook: str, secret: str, text: str) -> None:
+def send_markdown(webhook: str, secret: str, text: str, title: str = "🌱 TomoRise｜竞品周报") -> None:
     payload = {
         "msgtype": "markdown",
-        "markdown": {"title": "🌱 TomoRise｜竞品周报", "text": text},
+        "markdown": {"title": title, "text": text},
         "at": {"isAtAll": False},
     }
     request = Request(

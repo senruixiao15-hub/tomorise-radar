@@ -59,13 +59,13 @@ KOL已借助登录Modash档案进行近一年定向回溯，尚非365天全量�
 
 每周一09:00（Asia/Shanghai）的现有本聊天定时任务负责核查、复核与发布。没有自动采集API、付费API额度或全平台访问权限，不虚报自动抓取成功。
 
-### 钉钉周报
+### 钉钉日报
 
-`.github/workflows/tomorise-dingtalk-weekly.yml` 每周一10:00（Asia/Shanghai，UTC 02:00）读取上一完整周一至周日的已复核周报并发送。GitHub定时任务可能排队延迟；推送不等于自动采集数据。09:00维护任务须先完成数据核查、将600–900中文字的四模块周报与首张概览图发布到本仓库。报告不存在、周期不符、数据过期或原帖不属于该周时任务失败，不能把旧报告重新标成新周报。
-
-在**本仓库** Settings → Secrets and variables → Actions 添加 `DING_WEBHOOK_3`（完整原始Webhook）和 `DING_SECRET_3`（加签密钥）。LATAM仓库同名Secret不会跨仓库共享。密钥只在发送步骤通过环境变量读取，不写入代码、报告或日志。对Webhook使用官方HMAC-SHA256加签；只允许 `https://oapi.dingtalk.com/robot/send?access_token=...`。
-
-Actions页面手动运行时默认 `send=false`，只检查和导出预览，不发群消息；选择 `send=true` 才正式发送。定时运行会发送已复核报告。成功记录以当前自然周为缓存键，常规重复运行会跳过；GitHub缓存被清除或请求结果不明确时，先查看群消息再决定是否重跑，不能保证跨外部服务严格一次交付。工作流失败可在Actions查看原因。首图使用公开仓库PNG；移动端实际显示需在正式推送后检查。
+每天北京时间 07:00 开始复核昨天的数据。10:00 由原工作流 `.github/workflows/tomorise-dingtalk-weekly.yml` 触发日报，保留原路径以避免双重排程。GitHub 可能排队。原看板周报和月报继续归档，不再定时发群。
+使用当前仓库 DING_WEBHOOK_3、DING_SECRET_3。手动运行默认仅检查配置、日期和图片，禁止额外试发。每天按上海日期去重，GitHub 缓存丢失或发送结果不明时先核实群消息。
+本地更新数据后执行 `python tomorise_daily.py --prepare review.json --preview preview.md`（Pillow 和中文字体）。再去掉 --prepare 和参数复查。保存并发布 report_archive.json、tomorise-daily-日期.json 和同名 PNG 及数据增量。未复核、内容不匹配、图片不可读时拦截发送，禁止沿用旧报告。
+review.json 示例见 tomorise-daily-2026-12-27.json 内的 review 对象。day 为上海昨日，reviewed 仅人工复核后设 true。summary 写一句话，finding、action 对应真实案例。featured 是精选原帖的 platform:id 数组，details 为按此键组织的具体中文摘要，backfill 用于更早的补录，coverage 标明采集限制。只统计已确认达人合作。
+ads 仅接受当日确有投放依据的条目，每条含 Meta 广告库数字 id、brand、observed_for、verified、category、title、summary，另可提供确切 started、ended 日期。新发现不代表新开，消失不代表结束。没有可信广告证据时用 ad_note 说明。
 
 人工修正、收藏及测试结果是当前会话工作区，可导出/恢复JSON备份，兼容旧行动ID。Community Cloud临时磁盘不是持久数据库；多用户编辑需要另接持久服务。不要将个人测试、会话备份或密钥提交到公开仓库。
 
