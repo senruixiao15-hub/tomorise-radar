@@ -1,15 +1,15 @@
 {
   "base_sha256": "8570e0f90324815fe9a214fc6330490ad62256dacc0ce2efd7686eebd95cac89",
-  "materialized_sha256": "81f72dc45658f47199fbbc8e15011ffd81e37f64131aa6c3de823daaac60728a",
+  "materialized_sha256": "95ecfb6e186657deb1fc6c8c5f36e84152f1865657f385ce33b11cfc3fbc86a9",
   "base_commit": "d9e7d0a1de080117dcc01cac6d0cee6fa809a962",
-  "observed_on": "2026-12-28",
+  "observed_on": "2026-12-29",
   "new_posts": [
     {
       "id": "Dg8bzNSI391",
       "brand": "Brighterly",
       "account": "brighterly_",
       "published_at": "2026-12-17T22:55:56Z",
-      "views": 649,
+      "views": 666,
       "likes": null,
       "title": "阅读等级应该限制孩子选书吗？",
       "summary": "教育专家Claire Smizer解释阅读等级的用途，并鼓励家长保留孩子对超出等级图书的阅读兴趣；仅据配文。",
@@ -31,14 +31,14 @@
       "format": "Reel",
       "followers": 49000,
       "followers_approx": true,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
       "saves": null,
       "creator": null,
-      "views_raw": "649",
+      "views_raw": "666",
       "views_approx": false,
       "scope": "organic",
       "collaboration": "品牌原创/未见商业披露",
@@ -48,10 +48,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "views": null,
@@ -75,6 +75,21 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 649,
+          "views_raw": "649",
+          "views_approx": false,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/brighterly_/reels/"
@@ -104,10 +119,10 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/cuemath_usa/reel/DhLXOo7QZsS/",
       "format": "Reel",
-      "followers": 2781,
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
@@ -123,10 +138,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21"
       },
       "missing_reasons": {
@@ -152,6 +167,22 @@
             "likes": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 163,
+          "views_raw": "163",
+          "views_approx": false,
+          "likes": 2,
+          "comments": null,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/cuemath_usa/reels/"
@@ -185,10 +216,10 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/cuemath_usa/reel/DhIygKthPNC/",
       "format": "Reel",
-      "followers": 2781,
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "saves": null,
       "creator": null,
@@ -200,10 +231,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21",
         "comments": "2026-12-21",
         "shares": "2026-12-21"
@@ -233,6 +264,24 @@
             "shares": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 21000,
+          "views_raw": "2.1万",
+          "views_approx": true,
+          "likes": 256,
+          "comments": 3,
+          "shares": 17,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21",
+            "comments": "2026-12-21",
+            "shares": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/cuemath_usa/reels/"
@@ -242,7 +291,7 @@
       "brand": "Cuemath",
       "account": "cuemath_usa",
       "published_at": "2026-12-17T16:46:01Z",
-      "views": 220,
+      "views": 221,
       "likes": null,
       "title": "不会选公式时，先让孩子解释怎样想",
       "summary": "从遇题卡住、不知选哪个公式的学习困惑切入，说明可视化理解与教练引导，再邀请免费试课；仅据配文。",
@@ -262,16 +311,16 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/cuemath_usa/reel/DhDo4Vaz2Oa/",
       "format": "Reel",
-      "followers": 2781,
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
       "saves": null,
       "creator": null,
-      "views_raw": "220",
+      "views_raw": "221",
       "views_approx": false,
       "scope": "organic",
       "collaboration": "品牌原创/未见商业披露",
@@ -281,10 +330,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "views": null,
@@ -308,6 +357,21 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 220,
+          "views_raw": "220",
+          "views_approx": false,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/cuemath_usa/reels/"
@@ -317,7 +381,7 @@
       "brand": "Cuemath",
       "account": "cuemath_usa",
       "published_at": "2026-12-16T17:02:24Z",
-      "views": 465,
+      "views": 467,
       "likes": 4,
       "title": "公式会忘，推理能力怎样留在生活里",
       "summary": "用学科之外的推理、陌生问题及决策价值介绍创始人使命，引导免费一对一体验；仅据配文。",
@@ -337,16 +401,16 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/cuemath_usa/reel/DhBF-DGwpZe/",
       "format": "Reel",
-      "followers": 2781,
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
       "saves": null,
       "creator": null,
-      "views_raw": "465",
+      "views_raw": "467",
       "views_approx": false,
       "scope": "organic",
       "collaboration": "品牌原创/未见商业披露",
@@ -356,10 +420,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21"
       },
       "missing_reasons": {
@@ -385,6 +449,22 @@
             "likes": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 465,
+          "views_raw": "465",
+          "views_approx": false,
+          "likes": 4,
+          "comments": null,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/cuemath_usa/reels/"
@@ -414,10 +494,10 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/etw_etutorworld/reel/DhA8zsRksMp/",
       "format": "Reel",
-      "followers": 2050,
+      "followers": 2049,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
@@ -433,10 +513,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21"
       },
       "missing_reasons": {
@@ -462,6 +542,22 @@
             "likes": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 440,
+          "views_raw": "440",
+          "views_approx": false,
+          "likes": 5,
+          "comments": null,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
@@ -471,7 +567,7 @@
       "brand": "eTutorWorld",
       "account": "etw_etutorworld",
       "published_at": "2026-12-18T15:31:02Z",
-      "views": 1706,
+      "views": 1707,
       "likes": 25,
       "title": "两个未知数一个方程，能不能直接求结果？",
       "summary": "以SAT题目中的两个未知数设悬念，宣传五秒捷径，要求用户先评论再看答案，CTA为关注更多SAT技巧；仅据配文。",
@@ -491,16 +587,16 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/etw_etutorworld/reel/DhGFE-sDqtl/",
       "format": "Reel",
-      "followers": 2050,
+      "followers": 2049,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
       "saves": null,
       "creator": null,
-      "views_raw": "1706",
+      "views_raw": "1707",
       "views_approx": false,
       "scope": "organic",
       "collaboration": "品牌原创/未见商业披露",
@@ -510,10 +606,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21"
       },
       "missing_reasons": {
@@ -539,6 +635,22 @@
             "likes": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 1706,
+          "views_raw": "1706",
+          "views_approx": false,
+          "likes": 25,
+          "comments": null,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
@@ -548,7 +660,7 @@
       "brand": "eTutorWorld",
       "account": "etw_etutorworld",
       "published_at": "2026-12-20T16:12:37Z",
-      "views": 182,
+      "views": 183,
       "likes": 2,
       "title": "《沙丘》的沙漠星球可能存在吗？",
       "summary": "用《沙丘》的Arrakis引出行星失去海洋及系外行星问题，文案预告选择题互动，连接趣味科学一对一辅导；仅据配文。",
@@ -568,16 +680,16 @@
       "platform": "Instagram",
       "url": "https://www.instagram.com/etw_etutorworld/reel/DhLTa7wj4qx/",
       "format": "Reel",
-      "followers": 2050,
+      "followers": 2049,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "observed_on": "2026-12-28",
+      "followers_observed_on": "2026-12-29",
+      "observed_on": "2026-12-29",
       "thumbnail": null,
       "comments": null,
       "shares": null,
       "saves": null,
       "creator": null,
-      "views_raw": "182",
+      "views_raw": "183",
       "views_approx": false,
       "scope": "organic",
       "collaboration": "品牌原创/未见商业披露",
@@ -587,10 +699,10 @@
         "Caption"
       ],
       "analysis_status": "仅Caption及公开披露初判；完整视频、字幕和语音未分析",
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖底部链接time的datetime；按Asia/Shanghai归属日期。",
       "metric_observed_on": {
-        "views": "2026-12-28",
+        "views": "2026-12-29",
         "likes": "2026-12-21"
       },
       "missing_reasons": {
@@ -616,6 +728,22 @@
             "likes": "2026-12-21"
           },
           "metrics_note": "Instagram Reels播放列表及原帖。评论总数未明确返回时保留N/A，不按已加载评论条数估算；自然/付费流量未知。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 182,
+          "views_raw": "182",
+          "views_approx": false,
+          "likes": 2,
+          "comments": null,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "views": "2026-12-28",
+            "likes": "2026-12-21"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
@@ -766,12 +894,12 @@
         "Caption"
       ],
       "analysis_status": "Caption-only，未核画面、语音和字幕",
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "followers": 49000,
       "followers_approx": true,
-      "followers_observed_on": "2026-12-28",
-      "views": 6858,
-      "views_raw": "6858",
+      "followers_observed_on": "2026-12-29",
+      "views": 6936,
+      "views_raw": "6936",
       "views_approx": false,
       "likes": null,
       "comments": 0,
@@ -782,17 +910,36 @@
       "collaboration": "品牌原创",
       "evidence": "品牌Instagram主页与原帖署名一致。",
       "thumbnail": null,
-      "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖time datetime转上海日期",
       "metric_observed_on": {
-        "comments": "2026-12-28",
-        "views": "2026-12-28"
+        "comments": "2026-12-29",
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "likes": "未明确读取，保留N/A",
         "shares": "未明确读取，保留N/A",
         "saves": "未明确读取，保留N/A"
-      }
+      },
+      "metric_history": [
+        {
+          "observed_on": "2026-12-28",
+          "views": 6858,
+          "views_raw": "6858",
+          "views_approx": false,
+          "likes": null,
+          "comments": 0,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "comments": "2026-12-28",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。"
+        }
+      ],
+      "views_source": "https://www.instagram.com/brighterly_/reels/"
     },
     {
       "id": "DhRCshJMEgV",
@@ -880,12 +1027,12 @@
         "Caption"
       ],
       "analysis_status": "Caption-only，未核画面、语音和字幕",
-      "observed_on": "2026-12-28",
-      "followers": 2781,
+      "observed_on": "2026-12-29",
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "views": 38,
-      "views_raw": "38",
+      "followers_observed_on": "2026-12-29",
+      "views": 43,
+      "views_raw": "43",
       "views_approx": false,
       "likes": null,
       "comments": 0,
@@ -896,17 +1043,36 @@
       "collaboration": "品牌原创",
       "evidence": "品牌Instagram主页与原帖署名一致。",
       "thumbnail": null,
-      "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖time datetime转上海日期",
       "metric_observed_on": {
         "comments": "2026-12-28",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "likes": "未明确读取，保留N/A",
         "shares": "未明确读取，保留N/A",
         "saves": "未明确读取，保留N/A"
-      }
+      },
+      "metric_history": [
+        {
+          "observed_on": "2026-12-28",
+          "views": 38,
+          "views_raw": "38",
+          "views_approx": false,
+          "likes": null,
+          "comments": 0,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "comments": "2026-12-28",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。"
+        }
+      ],
+      "views_source": "https://www.instagram.com/cuemath_usa/reels/"
     },
     {
       "id": "DhYaqJshBmt",
@@ -937,12 +1103,12 @@
         "Caption"
       ],
       "analysis_status": "Caption-only，未核画面、语音和字幕",
-      "observed_on": "2026-12-28",
-      "followers": 2781,
+      "observed_on": "2026-12-29",
+      "followers": 2783,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "views": 761,
-      "views_raw": "761",
+      "followers_observed_on": "2026-12-29",
+      "views": 770,
+      "views_raw": "770",
       "views_approx": false,
       "likes": 6,
       "comments": 1,
@@ -953,17 +1119,37 @@
       "collaboration": "品牌原创",
       "evidence": "品牌Instagram主页与原帖署名一致。",
       "thumbnail": null,
-      "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖time datetime转上海日期",
       "metric_observed_on": {
-        "likes": "2026-12-28",
-        "comments": "2026-12-28",
-        "views": "2026-12-28"
+        "likes": "2026-12-29",
+        "comments": "2026-12-29",
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "shares": "未明确读取，保留N/A",
         "saves": "未明确读取，保留N/A"
-      }
+      },
+      "metric_history": [
+        {
+          "observed_on": "2026-12-28",
+          "views": 761,
+          "views_raw": "761",
+          "views_approx": false,
+          "likes": 6,
+          "comments": 1,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "likes": "2026-12-28",
+            "comments": "2026-12-28",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。"
+        }
+      ],
+      "views_source": "https://www.instagram.com/cuemath_usa/reels/"
     },
     {
       "id": "DhX_uTWHjO_",
@@ -1051,12 +1237,12 @@
         "Caption"
       ],
       "analysis_status": "Caption-only，未核画面、语音和字幕",
-      "observed_on": "2026-12-28",
-      "followers": 2050,
+      "observed_on": "2026-12-29",
+      "followers": 2049,
       "followers_approx": false,
-      "followers_observed_on": "2026-12-28",
-      "views": 619,
-      "views_raw": "619",
+      "followers_observed_on": "2026-12-29",
+      "views": 625,
+      "views_raw": "625",
       "views_approx": false,
       "likes": 6,
       "comments": 0,
@@ -1067,17 +1253,37 @@
       "collaboration": "品牌原创",
       "evidence": "品牌Instagram主页与原帖署名一致。",
       "thumbnail": null,
-      "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "published_evidence_note": "原帖time datetime转上海日期",
       "metric_observed_on": {
         "likes": "2026-12-28",
         "comments": "2026-12-28",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
       "missing_reasons": {
         "shares": "未明确读取，保留N/A",
         "saves": "未明确读取，保留N/A"
-      }
+      },
+      "metric_history": [
+        {
+          "observed_on": "2026-12-28",
+          "views": 619,
+          "views_raw": "619",
+          "views_approx": false,
+          "likes": 6,
+          "comments": 0,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "likes": "2026-12-28",
+            "comments": "2026-12-28",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "IG播放来自账号Reels页，赞评仅取原帖明确值。流量性质未知。"
+        }
+      ],
+      "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
     },
     {
       "id": "DhRj7GRtjzR",
@@ -1193,14 +1399,250 @@
         "shares": "未明确读取，保留N/A",
         "saves": "未明确读取，保留N/A"
       }
+    },
+    {
+      "platform": "Facebook",
+      "account": "Brighterly",
+      "brand": "Brighterly",
+      "id": "2722370434946374",
+      "published_at": "2026-12-28T08:04+08:00",
+      "format": "Reel",
+      "caption": null,
+      "title": "作业说要用尺子",
+      "summary": "孩子伏案写作业，画面用一句“作业说要用尺子”交代情境。平台标注 AI 内容，未核实报名引导。",
+      "highlight": "孩子伏案写作业，画面用一句“作业说要用尺子”交代情境。平台标注 AI 内容，未核实报名引导。",
+      "translation": "孩子伏案写作业，画面用一句“作业说要用尺子”交代情境。平台标注 AI 内容，未核实报名引导。",
+      "topic": "作业说要用尺子",
+      "layer": "上层",
+      "suggested_layer": "上层",
+      "category": "家长日常及搞笑内容",
+      "hook": "POV: The homework said to use a ruler",
+      "cta": null,
+      "cta_type": "无明确CTA",
+      "idea": "拍一题两种读法",
+      "action": "让孩子圈出题目里的单位，再说该用什么工具。",
+      "learning": "先用家长熟悉的作业指令引出读题难点。",
+      "analysis_inputs": [
+        "视频画面",
+        "画面文字"
+      ],
+      "analysis_status": "已核视频画面、画面文字，未核语音",
+      "style": "情境短视频",
+      "selling_points": "未明确展示",
+      "url": "https://www.facebook.com/reel/2722370434946374/",
+      "thumbnail": null,
+      "creator": null,
+      "scope": "organic",
+      "collaboration": "品牌原创",
+      "evidence": "品牌主页时间链接与原帖署名核对，未确认投放。",
+      "observed_on": "2026-12-29",
+      "followers": 52000,
+      "followers_approx": true,
+      "followers_observed_on": "2026-12-29",
+      "views": 121,
+      "views_raw": "121",
+      "views_approx": false,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "metrics_note": "仅纳入能与原帖对应的数值，自然或付费未知。",
+      "published_evidence_note": "Facebook主页时间链接，按北京时间展示到分钟",
+      "views_source": "https://www.facebook.com/Brighterly/reels_tab",
+      "metric_observed_on": {
+        "views": "2026-12-29"
+      },
+      "missing_reasons": {
+        "likes": "未取得明确原帖值",
+        "comments": "未取得明确原帖值",
+        "shares": "未取得明确原帖值",
+        "saves": "未取得明确原帖值"
+      }
+    },
+    {
+      "platform": "Instagram",
+      "account": "etw_etutorworld",
+      "brand": "eTutorWorld",
+      "id": "Dhf0-iomZvd",
+      "published_at": "2026-12-28T15:30:06Z",
+      "format": "Post",
+      "caption": "AP Physics exam in May? Here's your 5-step plan 👇\n\n1️⃣ Take a diagnostic test\n2️⃣ Learn the concepts before memorizing formulas\n3️⃣ Work problems, and keep an error log\n4️⃣ Practice FRQs regularly (they're half the score!)\n5️⃣ Beat the clock with full timed practice exams\n\nOur new study guide covers each step, plus the key topics and formulas for AP Physics 1 & 2.\n\n🔗 Read it at the link in bio\n📌 Save this for your next study session\n\n#APPhysics #APPhysics1 #APPhysics2 #APExams #PhysicsHelp #StudyTips #HighSchoolStudents #etutorworld",
+      "title": "AP 物理五步复习清单",
+      "summary": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "highlight": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "translation": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "topic": "AP 物理五步复习清单",
+      "layer": "中层",
+      "suggested_layer": "中层",
+      "category": "教育干货及育儿建议",
+      "hook": "AP Physics exam in May? Here's your 5-step plan",
+      "cta": "Read it at the link in bio\nSave this for your next study session",
+      "cta_type": "点击主页链接",
+      "idea": "改成小学应用题自查单",
+      "action": "把读题、画图和验算排成三步，请家长收藏。",
+      "learning": "只借鉴清单形式，AP 内容不适用于低年级。",
+      "analysis_inputs": [
+        "Caption",
+        "图片"
+      ],
+      "analysis_status": "已核Caption、图片，未核语音",
+      "style": "图文科普",
+      "selling_points": "五步学习指南",
+      "url": "https://www.instagram.com/etw_etutorworld/p/Dhf0-iomZvd/",
+      "thumbnail": null,
+      "creator": null,
+      "scope": "organic",
+      "collaboration": "品牌原创",
+      "evidence": "品牌主页时间链接与原帖署名核对，未确认投放。",
+      "observed_on": "2026-12-29",
+      "followers": 2049,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-29",
+      "views": null,
+      "views_raw": null,
+      "views_approx": false,
+      "likes": null,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "metrics_note": "仅纳入能与原帖对应的数值，自然或付费未知。",
+      "published_evidence_note": "Instagram原帖time转北京时间",
+      "creative_group": "etw-ap-physics-20261228",
+      "metric_observed_on": {
+        "comments": "2026-12-29"
+      },
+      "missing_reasons": {
+        "views": "未取得明确原帖值",
+        "likes": "未取得明确原帖值",
+        "shares": "未取得明确原帖值",
+        "saves": "未取得明确原帖值"
+      }
+    },
+    {
+      "platform": "Facebook",
+      "account": "etutorworld",
+      "brand": "eTutorWorld",
+      "id": "pfbid0fY7gQ7dHn71uH8HSXKXnQGPyWdaMXhYjJmRb1Vq3QFSS1eS6LbZ16h82C2X9dEFZl",
+      "published_at": "2026-12-28T23:30+08:00",
+      "format": "Post",
+      "caption": "AP Physics exam in May? Here's your 5-step plan\nTake a diagnostic test\nLearn the concepts before memorizing formulas\nWork problems, and keep an error log\nPractice FRQs regularly (they're half the score!)\nBeat the clock with full timed practice exams\nOur new study guide covers each step, plus the key topics and formulas for AP Physics 1 & 2.\nRead it at the link in bio\nSave this for your next study session\n#APPhysics #APPhysics1 #APPhysics2 #APExams #PhysicsHelp #StudyTips #HighSchoolStudents #etutorworld",
+      "title": "AP 物理五步复习清单",
+      "summary": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "highlight": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "translation": "先诊断、再理解概念并记错题，接着练主观题和限时模拟，最后请学生收藏并看主页指南。",
+      "topic": "AP 物理五步复习清单",
+      "layer": "中层",
+      "suggested_layer": "中层",
+      "category": "教育干货及育儿建议",
+      "hook": "AP Physics exam in May? Here's your 5-step plan",
+      "cta": "Read it at the link in bio\nSave this for your next study session",
+      "cta_type": "点击主页链接",
+      "idea": "改成小学应用题自查单",
+      "action": "把读题、画图和验算排成三步，请家长收藏。",
+      "learning": "只借鉴清单形式，AP 内容不适用于低年级。",
+      "analysis_inputs": [
+        "Caption"
+      ],
+      "analysis_status": "Caption-only",
+      "style": "图文科普",
+      "selling_points": "五步学习指南",
+      "url": "https://www.facebook.com/etutorworld/posts/pfbid0fY7gQ7dHn71uH8HSXKXnQGPyWdaMXhYjJmRb1Vq3QFSS1eS6LbZ16h82C2X9dEFZl",
+      "thumbnail": null,
+      "creator": null,
+      "scope": "organic",
+      "collaboration": "品牌原创",
+      "evidence": "品牌主页时间链接与原帖署名核对，未确认投放。",
+      "observed_on": "2026-12-29",
+      "followers": 2400,
+      "followers_approx": true,
+      "followers_observed_on": "2026-12-29",
+      "views": null,
+      "views_raw": null,
+      "views_approx": false,
+      "likes": null,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "metrics_note": "仅纳入能与原帖对应的数值，自然或付费未知。",
+      "published_evidence_note": "Facebook主页时间链接，按北京时间展示到分钟",
+      "creative_group": "etw-ap-physics-20261228",
+      "metric_observed_on": {
+        "comments": "2026-12-29"
+      },
+      "missing_reasons": {
+        "views": "未取得明确原帖值",
+        "likes": "未取得明确原帖值",
+        "shares": "未取得明确原帖值",
+        "saves": "未取得明确原帖值"
+      }
+    },
+    {
+      "platform": "Instagram",
+      "account": "etw_etutorworld",
+      "brand": "eTutorWorld",
+      "id": "DhauD73iWLC",
+      "published_at": "2026-12-26T15:54:06Z",
+      "format": "Reel",
+      "caption": "Winter break brain check! ❄️☕🧤 Look closely, because there's a trick hiding in the last line. Drop your answer below and tag someone who'll get it wrong 👀 Answer in the comments tomorrow!\n#BrainTeaser #MathPuzzle #WinterBreak #MathForKids #etutorworld",
+      "title": "最后一行少了一只手套",
+      "summary": "雪花、热饮和手套组成算式，最后一行把一双手套换成一只，还出现乘号。邀请观众留言并标记朋友。",
+      "highlight": "雪花、热饮和手套组成算式，最后一行把一双手套换成一只，还出现乘号。邀请观众留言并标记朋友。",
+      "translation": "雪花、热饮和手套组成算式，最后一行把一双手套换成一只，还出现乘号。邀请观众留言并标记朋友。",
+      "topic": "最后一行少了一只手套",
+      "layer": "上层",
+      "suggested_layer": "上层",
+      "category": "数学知识及趣味挑战",
+      "hook": "Winter break brain check!",
+      "cta": "Drop your answer below and tag someone who'll get it wrong 👀",
+      "cta_type": "评论互动",
+      "idea": "把观察题做成亲子挑战",
+      "action": "倒计时结束先问孩子哪处变了，再请家长贴出算法。",
+      "learning": "记录能指出单位和运算顺序的回答。",
+      "analysis_inputs": [
+        "视频画面",
+        "画面文字",
+        "Caption"
+      ],
+      "analysis_status": "已核视频画面、画面文字、Caption，未核语音",
+      "style": "数学挑战",
+      "selling_points": "未明确展示",
+      "url": "https://www.instagram.com/etw_etutorworld/reel/DhauD73iWLC/",
+      "thumbnail": null,
+      "creator": null,
+      "scope": "organic",
+      "collaboration": "品牌原创",
+      "evidence": "品牌主页时间链接与原帖署名核对，未确认投放。",
+      "observed_on": "2026-12-29",
+      "followers": 2049,
+      "followers_approx": false,
+      "followers_observed_on": "2026-12-29",
+      "views": 142,
+      "views_raw": "142",
+      "views_approx": false,
+      "likes": 2,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "metrics_note": "仅纳入能与原帖对应的数值，自然或付费未知。",
+      "published_evidence_note": "Instagram原帖time转北京时间",
+      "views_source": "https://www.instagram.com/etw_etutorworld/reels/",
+      "metric_observed_on": {
+        "views": "2026-12-29",
+        "likes": "2026-12-29",
+        "comments": "2026-12-29"
+      },
+      "missing_reasons": {
+        "shares": "未取得明确原帖值",
+        "saves": "未取得明确原帖值"
+      }
     }
   ],
   "post_updates": {
     "Instagram:Dg3Ul6ph6b4": {
-      "views": 3820,
-      "views_raw": "3820",
-      "observed_on": "2026-12-28",
-      "followers_observed_on": "2026-12-28",
+      "views": 3822,
+      "views_raw": "3822",
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1228,20 +1670,36 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 3820,
+          "views_raw": "3820",
+          "views_approx": false,
+          "likes": null,
+          "comments": 3,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "comments": "2026-12-16",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "metric_observed_on": {
         "comments": "2026-12-16",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "views_source": "https://www.instagram.com/brighterly_/reels/"
     },
     "Instagram:DgyOdQfIgfv": {
-      "views": 901,
-      "views_raw": "901",
-      "observed_on": "2026-12-28",
-      "followers_observed_on": "2026-12-28",
+      "views": 906,
+      "views_raw": "906",
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1269,19 +1727,36 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 901,
+          "views_raw": "901",
+          "views_approx": false,
+          "likes": null,
+          "comments": 1,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "comments": "2026-12-16",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "metric_observed_on": {
         "comments": "2026-12-16",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "views_source": "https://www.instagram.com/brighterly_/reels/"
     },
     "Instagram:DgddjCaI6tu": {
-      "views": 2084,
-      "views_raw": "2084",
-      "observed_on": "2026-12-21",
+      "views": 2097,
+      "views_raw": "2097",
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1293,20 +1768,37 @@
           "shares": null,
           "followers": 49000,
           "followers_observed_on": "2026-12-16"
+        },
+        {
+          "observed_on": "2026-12-21",
+          "views": 2084,
+          "views_raw": "2084",
+          "views_approx": false,
+          "likes": null,
+          "comments": 0,
+          "shares": null,
+          "followers": 49000,
+          "followers_observed_on": "2026-12-16",
+          "metric_observed_on": {
+            "comments": "2026-12-16",
+            "views": "2026-12-21"
+          },
+          "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
         }
       ],
       "metric_observed_on": {
         "comments": "2026-12-16",
-        "views": "2026-12-21"
+        "views": "2026-12-29"
       },
-      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
+      "views_source": "https://www.instagram.com/brighterly_/reels/"
     },
     "Instagram:Dg76fk3N8XG": {
       "views": 224,
       "views_raw": "224",
-      "followers": 2781,
-      "observed_on": "2026-12-28",
-      "followers_observed_on": "2026-12-28",
+      "followers": 2783,
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1335,22 +1827,39 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 224,
+          "views_raw": "224",
+          "views_approx": false,
+          "likes": 2,
+          "comments": 0,
+          "shares": null,
+          "followers": 2781,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "likes": "2026-12-16",
+            "comments": "2026-12-16",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "metric_observed_on": {
         "likes": "2026-12-16",
         "comments": "2026-12-16",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "views_source": "https://www.instagram.com/cuemath_usa/reels/"
     },
     "Instagram:Dg7x9qNiV0o": {
       "views": 63,
       "views_raw": "63",
-      "followers": 2050,
-      "observed_on": "2026-12-28",
-      "followers_observed_on": "2026-12-28",
+      "followers": 2049,
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1379,22 +1888,39 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 63,
+          "views_raw": "63",
+          "views_approx": false,
+          "likes": 1,
+          "comments": 0,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "likes": "2026-12-16",
+            "comments": "2026-12-16",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "metric_observed_on": {
         "likes": "2026-12-16",
         "comments": "2026-12-16",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
     },
     "Instagram:Dg5auPlFW9P": {
       "views": 518,
       "views_raw": "518",
-      "followers": 2050,
-      "observed_on": "2026-12-28",
-      "followers_observed_on": "2026-12-28",
+      "followers": 2049,
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1423,20 +1949,39 @@
             "views": "2026-12-28"
           },
           "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+        },
+        {
+          "observed_on": "2026-12-28",
+          "views": 518,
+          "views_raw": "518",
+          "views_approx": false,
+          "likes": 2,
+          "comments": 0,
+          "shares": null,
+          "followers": 2050,
+          "followers_observed_on": "2026-12-28",
+          "metric_observed_on": {
+            "likes": "2026-12-16",
+            "comments": "2026-12-16",
+            "views": "2026-12-28"
+          },
+          "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。"
         }
       ],
       "metric_observed_on": {
         "likes": "2026-12-16",
         "comments": "2026-12-16",
-        "views": "2026-12-28"
+        "views": "2026-12-29"
       },
-      "metrics_note": "12月28日仅刷新主页粉丝和Reels列表播放，赞评保留上次日期，流量性质未知。",
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
       "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
     },
     "Instagram:Dg0FshZkVyA": {
-      "views": 300,
-      "views_raw": "300",
-      "observed_on": "2026-12-21",
+      "views": 303,
+      "views_raw": "303",
+      "followers": 2049,
+      "observed_on": "2026-12-29",
+      "followers_observed_on": "2026-12-29",
       "metric_history": [
         {
           "observed_on": "2026-12-16",
@@ -1448,15 +1993,34 @@
           "shares": 1,
           "followers": 2044,
           "followers_observed_on": "2026-12-16"
+        },
+        {
+          "observed_on": "2026-12-21",
+          "views": 300,
+          "views_raw": "300",
+          "views_approx": false,
+          "likes": 6,
+          "comments": 1,
+          "shares": 1,
+          "followers": 2044,
+          "followers_observed_on": "2026-12-16",
+          "metric_observed_on": {
+            "likes": "2026-12-16",
+            "comments": "2026-12-16",
+            "shares": "2026-12-16",
+            "views": "2026-12-21"
+          },
+          "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
         }
       ],
       "metric_observed_on": {
         "likes": "2026-12-16",
         "comments": "2026-12-16",
         "shares": "2026-12-16",
-        "views": "2026-12-21"
+        "views": "2026-12-29"
       },
-      "metrics_note": "Instagram公开页面；2026-12-21仅更新Reels累计Views；赞评等未重新完整取得，沿用2026-12-16快照；时间不一致的ER-V不再计算，保留于历史快照。"
+      "metrics_note": "12月29日读取主页和Reels列表。互动量按各字段日期，未复核的沿用旧值。自然或付费未知。",
+      "views_source": "https://www.instagram.com/etw_etutorworld/reels/"
     },
     "Instagram:DgxqHxMJPDJ": {
       "views": 12000,
@@ -1545,7 +2109,7 @@
       "followers": 49000,
       "followers_raw": "4.9万",
       "followers_approx": true,
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "evidence": "官网页脚直接链接此Instagram主页；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。 12月28日复核Instagram主页粉丝展示值。",
       "reason": "获取稳定ID；测试Business Discovery字段和90天分页",
       "history": [
@@ -1559,6 +2123,35 @@
           "observed_on": "2026-12-21",
           "followers": 49000,
           "followers_raw": "4.9万",
+          "followers_approx": true
+        },
+        {
+          "observed_on": "2026-12-28",
+          "followers": 49000,
+          "followers_raw": "4.9万",
+          "followers_approx": true
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "brand": "Brighterly",
+      "platform": "Facebook",
+      "handle": "Brighterly",
+      "url": "https://www.facebook.com/Brighterly/",
+      "market": "global_na_relevant",
+      "level": "A",
+      "followers": 52000,
+      "followers_raw": "52K",
+      "followers_approx": true,
+      "observed_on": "2026-12-29",
+      "evidence": "官网页脚直接链接此Facebook主页",
+      "reason": "确认PPCA与Page字段权限；尚未获得竞品API返回",
+      "history": [
+        {
+          "observed_on": "2026-12-16",
+          "followers": 52000,
+          "followers_raw": "52K",
           "followers_approx": true
         }
       ]
@@ -1574,7 +2167,7 @@
       "followers": 483000,
       "followers_raw": "48.3万",
       "followers_approx": true,
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "evidence": "官网页脚直接链接此Instagram 12月28日复核Instagram主页粉丝展示值。",
       "reason": "与cuemath_usa分组；为每条内容单独标目标市场",
       "history": [
@@ -1582,6 +2175,12 @@
           "observed_on": "2026-12-16",
           "followers": 484000,
           "followers_raw": "48.4万",
+          "followers_approx": true
+        },
+        {
+          "observed_on": "2026-12-28",
+          "followers": 483000,
+          "followers_raw": "48.3万",
           "followers_approx": true
         }
       ]
@@ -1594,10 +2193,10 @@
       "url": "https://www.instagram.com/cuemath_usa/",
       "market": "us_positioned",
       "level": "B",
-      "followers": 2781,
-      "followers_raw": "2781",
+      "followers": 2783,
+      "followers_raw": "2783",
       "followers_approx": false,
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "evidence": "名称Cuemath🇺🇸；主页指向trial.cuemath.com/swipe-math-eval-tutoring，含utm_medium=cuemathusa；未完成官网反向关联；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。 12月28日复核Instagram主页粉丝展示值。",
       "reason": "优先取得官网/已确认官号关联证据；区域身份与实际受众地区分开",
       "history": [
@@ -1612,6 +2211,12 @@
           "followers": 2352,
           "followers_raw": "2352",
           "followers_approx": false
+        },
+        {
+          "observed_on": "2026-12-28",
+          "followers": 2781,
+          "followers_raw": "2781",
+          "followers_approx": false
         }
       ]
     },
@@ -1623,10 +2228,10 @@
       "url": "https://www.instagram.com/etw_etutorworld/",
       "market": "us_relevant",
       "level": "B",
-      "followers": 2050,
-      "followers_raw": "2050",
+      "followers": 2049,
+      "followers_raw": "2049",
       "followers_approx": false,
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "evidence": "eTutorWorld | K-12 Tutoring & Test Prep；Live 1:1；Trusted by US families since 2008；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。 12月28日复核Instagram主页粉丝展示值。",
       "reason": "补官网反向关联；验证专业账号及Business Discovery返回",
       "history": [
@@ -1641,6 +2246,35 @@
           "followers": 2052,
           "followers_raw": "2052",
           "followers_approx": false
+        },
+        {
+          "observed_on": "2026-12-28",
+          "followers": 2050,
+          "followers_raw": "2050",
+          "followers_approx": false
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "brand": "eTutorWorld",
+      "platform": "Facebook",
+      "handle": "etutorworld",
+      "url": "https://www.facebook.com/etutorworld/",
+      "market": "us_relevant",
+      "level": "B",
+      "followers": 2400,
+      "followers_raw": "2.4K",
+      "followers_approx": true,
+      "observed_on": "2026-12-29",
+      "evidence": "eTutorWorld；Personalized 1-on-1 Live Online Tutoring & Test Prep for K-12；Canton, MI美国公开商业地址",
+      "reason": "补官网关联及稳定Page ID，验证PPCA",
+      "history": [
+        {
+          "observed_on": "2026-12-16",
+          "followers": 2400,
+          "followers_raw": "2.4K",
+          "followers_approx": true
         }
       ]
     },
@@ -1655,7 +2289,7 @@
       "followers": 45000,
       "followers_raw": "4.5万",
       "followers_approx": true,
-      "observed_on": "2026-12-28",
+      "observed_on": "2026-12-29",
       "evidence": "品牌名及3000+ subjects定位，主页品牌官网外链；2026-12-21重新读取Instagram主页及粉丝快照，原官方关联核验依据保留。 12月28日复核Instagram主页粉丝展示值。",
       "reason": "官网当前HTTP访问失败，待补官网反向关联；测试Meta接口",
       "history": [
@@ -1669,6 +2303,12 @@
           "observed_on": "2026-12-21",
           "followers": 44000,
           "followers_raw": "4.4万",
+          "followers_approx": true
+        },
+        {
+          "observed_on": "2026-12-28",
+          "followers": 45000,
+          "followers_raw": "4.5万",
           "followers_approx": true
         }
       ]
@@ -1811,12 +2451,12 @@
     }
   ],
   "meta": {
-    "cutoff": "2026-12-28",
+    "cutoff": "2026-12-29",
     "timezone": "Asia/Shanghai",
     "title": "Tomorise Radar",
     "version": "0.4-k12-2026-12-21",
-    "collection": "Instagram、TikTok公开定向样本及Modash辅助核验，非全量",
-    "analysis": "Caption初判，不替代视频/语音分析",
+    "collection": "Instagram主页与Reels、Facebook品牌时间链接、Modash近30日品牌提及、美国Meta广告库、K12官网",
+    "analysis": "按帖标注配文或画面核验范围，未分析音频",
     "sources": [
       "Instagram官方主页、Reels标签页和原帖",
       "Modash公开Parenting目录",
@@ -1867,20 +2507,31 @@
         "status": "本周核实6条官号帖和2条披露广告，刷新5个IG主页粉丝。",
         "sources": "Instagram原帖及Reels列表、TikTok原帖、Modash日期、K12官网",
         "limitations": "Caption-only。Facebook需验证，YouTube仅核Brighterly主页。其他未复核数据过期，保留原日期。Modash索引仍收集中，未完成365天全量。K12官网未见四平台直链。"
+      },
+      {
+        "date": "2026-12-29",
+        "status": "12月28日三条官号原帖，另补12月26日一条。AP指南跨平台同文关联。",
+        "posts": 39,
+        "new_organic": 4,
+        "new_kol": 0,
+        "updated_views": 19,
+        "sources": "Instagram主页与Reels、Facebook品牌时间链接、Modash近30日品牌提及、美国Meta广告库、K12官网",
+        "limitations": "Brighterly美国广告主页当前无匹配，不能回推昨日。其他广告未核。Modash最近一组仍在收集，孟买幕后未纳入北美。YouTube及TikTok仅抽查，K12官网无已核社媒链接。未重读的历史指标均可能过期。"
       }
     ],
     "coverage": {
-      "posts": 35,
-      "organic": 24,
+      "posts": 39,
+      "organic": 28,
       "kol": 11,
       "creators": 7,
       "confirmed_kol": 7,
       "suspected_kol": 4,
       "completeness": "部分定向样本，全量覆盖率未知",
-      "content_analysis": "Caption-only",
+      "content_analysis": "按原帖标注配文及画面",
       "platforms_with_posts": [
         "Instagram",
-        "TikTok"
+        "TikTok",
+        "Facebook"
       ],
       "brands": 5,
       "pending_account_verification": [
@@ -1888,7 +2539,7 @@
       ]
     },
     "errors": [
-      "Caption-only。Facebook需验证，YouTube仅核Brighterly主页。其他未复核数据过期，保留原日期。Modash索引仍收集中，未完成365天全量。K12官网未见四平台直链。"
+      "Brighterly美国广告主页当前无匹配，不能回推昨日。其他广告未核。Modash最近一组仍在收集，孟买幕后未纳入北美。YouTube及TikTok仅抽查，K12官网无已核社媒链接。未重读的历史指标均可能过期。"
     ]
   },
   "annual_audit": {
@@ -2060,6 +2711,16 @@
         "status": "本周核实6条官号帖和2条披露广告，刷新5个IG主页粉丝。",
         "sources": "Instagram原帖及Reels列表、TikTok原帖、Modash日期、K12官网",
         "limitations": "Caption-only。Facebook需验证，YouTube仅核Brighterly主页。其他未复核数据过期，保留原日期。Modash索引仍收集中，未完成365天全量。K12官网未见四平台直链。"
+      },
+      {
+        "date": "2026-12-29",
+        "status": "12月28日三条官号原帖，另补12月26日一条。AP指南跨平台同文关联。",
+        "posts": 39,
+        "new_organic": 4,
+        "new_kol": 0,
+        "updated_views": 19,
+        "sources": "Instagram主页与Reels、Facebook品牌时间链接、Modash近30日品牌提及、美国Meta广告库、K12官网",
+        "limitations": "Brighterly美国广告主页当前无匹配，不能回推昨日。其他广告未核。Modash最近一组仍在收集，孟买幕后未纳入北美。YouTube及TikTok仅抽查，K12官网无已核社媒链接。未重读的历史指标均可能过期。"
       }
     ]
   },
