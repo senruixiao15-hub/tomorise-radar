@@ -65,7 +65,7 @@ KOL已借助登录Modash档案进行近一年定向回溯，尚非365天全量�
 使用当前仓库 DING_WEBHOOK_3、DING_SECRET_3。手动运行默认仅检查配置、日期和图片，禁止额外试发。每天按上海日期去重，GitHub 缓存丢失或发送结果不明时先核实群消息。
 本地更新数据后执行 `python tomorise_daily.py --prepare review.json --preview preview.md`（Pillow 和中文字体）。再去掉 --prepare 和参数复查。保存并发布 report_archive.json、tomorise-daily-日期.json 和同名 PNG 及数据增量。未复核、内容不匹配、图片不可读时拦截发送，禁止沿用旧报告。
 review.json 示例见 tomorise-daily-2026-12-27.json 内的 review 对象。day 为上海昨日，reviewed 仅人工复核后设 true。summary 写一句话，finding、action 对应真实案例。featured 是精选原帖的 platform:id 数组，details 为按此键组织的具体中文摘要，backfill 用于更早的补录，coverage 标明采集限制。只统计已确认达人合作。
-ads 仅接受当日确有投放依据的条目，每条含 Meta 广告库数字 id、brand、observed_for、verified、category、title、summary，另可提供确切 started、ended 日期。新发现不代表新开，消失不代表结束。没有可信广告证据时用 ad_note 说明。
+日报只保留达人合作、官号动态、今日洞察。停止采集和展示 Meta 在投广告。首图下方附原图链接及各品牌平台收录数，补录不计入昨日。
 
 人工修正、收藏及测试结果是当前会话工作区，可导出/恢复JSON备份，兼容旧行动ID。Community Cloud临时磁盘不是持久数据库；多用户编辑需要另接持久服务。不要将个人测试、会话备份或密钥提交到公开仓库。
 

@@ -18,7 +18,7 @@ DASHBOARD = "https://tomorise-radar.streamlit.app/"
 RAW = "https://raw.githubusercontent.com/senruixiao15-hub/tomorise-radar/main/"
 WEEK = "一二三四五六日"
 PLATFORMS = ("Instagram", "Facebook", "TikTok", "YouTube")
-HEADINGS = ["🤝 达人合作", "📱 官号动态", "📢 Meta 在投广告", "💡 今日洞察"]
+HEADINGS = ["🤝 达人合作", "📱 官号动态", "💡 今日洞察"]
 
 
 def require(condition, message):
@@ -100,30 +100,13 @@ def clean(value):
     return text.replace("[", "【").replace("]", "】")
 
 
-def advertising(review, brands, day):
-    ads = {}
-    for ad in review.get("ads", []):
-        ad_id = str(ad["id"])
-        require(ad_id.isdigit() and ad["brand"] in brands, "广告 ID 或主体错误")
-        require(ad["observed_for"] == str(day) and ad.get("verified") is True, "广告时段未复核")
-        require(ad_id not in ads, "广告 ID 重复")
-        ads[ad_id] = ad
-    if not ads:
-        return [clean(review.get("ad_note") or "昨日投放状态未核实，暂无可引用广告。")]
-    lines = []
-    stats = [f"昨日有投放记录的样本共 {len(ads)} 条"]
-    for key, label in (("started", "新开"), ("ended", "结束")):
-        known = sum(ad.get(key) == str(day) for ad in ads.values())
-        if known or all(ad.get(key) for ad in ads.values()):
-            stats.append(f"{label} {known} 条")
-    lines.append("，".join(stats) + "。")
-    for brand, records in group_by(ads.values(), "brand").items():
-        lines.append(f"**{brand}｜{len(records)} 条**")
-        for category, group in group_by(records, "category").items():
-            sample = group[0]
-            link = f"https://www.facebook.com/ads/library/?id={sample['id']}"
-            lines.append(f"- **{clean(category)} · {len(group)} 条**　[{clean(sample['title'])}]({link})　{clean(sample['summary'])}")
-    return lines
+def text_counts(posts):
+    parts = []
+    for brand, group in group_by(posts, "brand").items():
+        counts = group_by(group, "platform")
+        details = "、".join(f"{platform} {len(items)} 条" for platform, items in counts.items())
+        parts.append(f"{brand}（{details}）")
+    return "，".join(parts)
 
 
 def render(data, day, review, picture):
@@ -144,7 +127,11 @@ def render(data, day, review, picture):
     require(intro, "缺少日报导语")
     lines = [f"### {TITLE}", f"{day:%Y.%m.%d} · 周{WEEK[day.weekday()]} · 北京时间",
              intro + f" 昨日收录 {len(official)} 条官号原帖、{len(creators)} 条已确认合作帖。",
-             f"![已收录]({RAW}{picture})"]
+             f"![已收录]({RAW}{picture})", f"[查看统计原图](https://github.com/senruixiao15-hub/tomorise-radar/blob/main/{picture})"]
+    if official:
+        lines.append("官号发布 · " + text_counts(official))
+    if creators:
+        lines.append(f"合作达人 {rows[0][1][-1]} 位 · " + text_counts(creators))
     selected = set(review.get("featured", [item["key"] for item in creators + official]))
     require(selected <= {item["key"] for item in creators + official}, "精选原帖不属于当天或未确认")
     for section, group, scope in zip(HEADINGS, [creators, official], ["kol", "organic"]):
@@ -168,8 +155,8 @@ def render(data, day, review, picture):
                 detail = review.get("details", {}).get(item["key"], item["summary"])
                 require(re.fullmatch(r"https://(?:www\.)?(?:instagram\.com|facebook\.com|youtube\.com|youtu\.be|tiktok\.com)/[^\s()]+",item["url"]), "原帖链接不合规")
                 lines.append(f"- {prefix}**{item['platform']}{account}**　[{clean(item['title'])}]({item['url']})　{clean(detail)}")
-    lines.extend(["### " + HEADINGS[2], *advertising(review, brands, day), "### " + HEADINGS[3]])
-    if creators or official or review.get("ads") or extra:
+    lines.append("### " + HEADINGS[2])
+    if creators or official or extra:
         require(review.get("finding") and review.get("action"), "需要有证据的发现和测试建议")
         lines.append(f"- **{clean(review['finding'])}**　{clean(review['action'])}")
     else:
@@ -202,6 +189,8 @@ def main():
     filename = f"tomorise-竞品日报-{day}.md"
     if args.prepare:
         review = json.loads(args.prepare.read_text())
+        review.pop("ad_note", None)
+        review.pop("ads", None)
     else:
         require(package.exists(), "昨日数据尚未复核，不沿用旧报告")
         saved = json.loads(package.read_text())
