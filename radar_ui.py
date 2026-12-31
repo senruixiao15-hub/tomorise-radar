@@ -62,10 +62,12 @@ def navigation(page):
 
 def periods(cutoff):
     # A widget rendered in the shared entrypoint preserves month on every page.
-    left,right=st.columns([1,4]);left.caption('统一统计周期 · 按发布日期')
-    month=right.selectbox('统计周期',range(13),index=datetime.now(core.TZ).month,format_func=lambda n:'2026全年' if n==0 else f'{n}月',key='radar_month',label_visibility='collapsed')
-    lo,hi=core.period_bounds(month,cutoff)
-    label='2026全年' if month==0 else f'2026年{month}月'
+    today=datetime.now(core.TZ).date()
+    left,right=st.columns([1,4])
+    year=left.selectbox('统计年份',range(max(today.year,cutoff.year),2025,-1),key='radar_year',label_visibility='collapsed')
+    month=right.selectbox('统计周期',range(13),index=today.month,format_func=lambda n:f'{year}全年' if n==0 else f'{n}月',key='radar_month',label_visibility='collapsed')
+    lo,hi=core.period_bounds(month,cutoff,year)
+    label=f'{year}全年' if month==0 else f'{year}年{month}月'
     st.caption(f'{label} · 统计截至 {cutoff} · 有效数据 {lo}—{hi if hi>=lo else "尚无有效日期"} · Asia/Shanghai')
     return month,lo,hi,label
 
@@ -172,13 +174,15 @@ def kol_strategy(ps,brand_names):
     st.caption('合作规模仅指收录样本；粉丝及受众是观测快照，未知画像标待核验。重复=本期同平台同账号≥2帖，不等于已确认长期合约。')
 
 def scale(ps,brand_names,month):
-    rows=core.monthly_scale(ps,brand_names);frame=pd.DataFrame(rows)
-    st.caption('2026年1–12月 · 沿用品牌/平台/内容筛选；选中月份突出显示。0仅表示台账未收录，不能解释为实际没有合作。')
+    year=st.session_state['radar_year']
+    ps=[post for post in ps if post['date'].year==year]
+    rows=core.monthly_scale(ps,brand_names,year);frame=pd.DataFrame(rows)
+    st.caption(f'{year}年1–12月 · 沿用品牌/平台/内容筛选；选中月份突出显示。0仅表示台账未收录，不能解释为实际没有合作。')
     available=frame[frame['已收录帖数']>0].copy()
     if len(available):
-        available['选中月份']=available['月份'].eq(f'2026-{month:02d}') if month else True
+        available['选中月份']=available['月份'].eq(f'{year}-{month:02d}') if month else True
         for col,metric in zip(st.columns(2),['已收录达人数','已收录帖数']):
-            with col:st.altair_chart(alt.Chart(available).mark_bar().encode(x=alt.X('月份:N',scale=alt.Scale(domain=[f'2026-{m:02d}' for m in range(1,13)])),y=metric+':Q',color='品牌:N',opacity=alt.condition('datum.选中月份',alt.value(1),alt.value(.3)),tooltip=['月份','品牌',metric]).properties(height=230),width='stretch')
+            with col:st.altair_chart(alt.Chart(available).mark_bar().encode(x=alt.X('月份:N',scale=alt.Scale(domain=[f'{year}-{m:02d}' for m in range(1,13)])),y=metric+':Q',color='品牌:N',opacity=alt.condition('datum.选中月份',alt.value(1),alt.value(.3)),tooltip=['月份','品牌',metric]).properties(height=230),width='stretch')
     st.dataframe(frame,hide_index=True,width='stretch')
     chosen=ps if month==0 else [p for p in ps if p['date'].month==month]
     unique={ (p['platform'],p['account']):p for p in chosen }

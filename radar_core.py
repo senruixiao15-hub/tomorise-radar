@@ -75,9 +75,10 @@ def normalized(data,edits=None):
         lookup[key]=p
     return sorted(lookup.values(),key=lambda p:(p['date'],p['id']),reverse=True)
 
-def period_bounds(month,cutoff):
-    lo=date(2026,month or 1,1)
-    nominal=date(2026,12,31) if month==0 else date(2026,month,calendar.monthrange(2026,month)[1])
+def period_bounds(month,cutoff,year=None):
+    year=cutoff.year if year is None else year
+    lo=date(year,month or 1,1)
+    nominal=date(year,12,31) if month==0 else date(year,month,calendar.monthrange(year,month)[1])
     return lo,min(nominal,cutoff)
 
 def within(ps,lo,hi):
@@ -164,11 +165,11 @@ def build_brief(ps,past=(),weekly=False,scope='organic',excluded=()):
             if chinese_count(prose()+p['action'])<=250:ideas[i]+='：'+p['action']
     return dict(summary=summary,highlights=highlights,ideas=ideas,words=chinese_count(prose()),empty=False)
 
-def monthly_scale(ps,brand_names):
+def monthly_scale(ps,brand_names,year=2026):
     rows=[]
     for month in range(1,13):
         for brand in brand_names:
-            group=[p for p in ps if p['date'].year==2026 and p['date'].month==month and p['brand']==brand]
+            group=[p for p in ps if p['date'].year==year and p['date'].month==month and p['brand']==brand]
             authors={(p['platform'],p['account'].casefold()) for p in group}
-            rows.append({'月份':f'2026-{month:02d}','品牌':brand,'已收录达人数':len(authors),'已收录帖数':len(group),'确认合作帖':sum(p['confirmed'] for p in group),'疑似合作帖':sum(not p['confirmed'] for p in group),'覆盖':'部分样本' if group else '未收录，非无合作','等级分布':'、'.join(f'{t} {len({(p["platform"],p["account"]) for p in group if p["tier"]==t})}' for t in sorted({p['tier'] for p in group})) or NA,'类型分布':'、'.join(f'{t} {len({(p["platform"],p["account"].casefold()) for p in group if p.get("creator_category")==t})}' for t in sorted({p.get('creator_category','待核验') for p in group})) or NA})
+            rows.append({'月份':f'{year}-{month:02d}','品牌':brand,'已收录达人数':len(authors),'已收录帖数':len(group),'确认合作帖':sum(p['confirmed'] for p in group),'疑似合作帖':sum(not p['confirmed'] for p in group),'覆盖':'部分样本' if group else '未收录，非无合作','等级分布':'、'.join(f'{t} {len({(p["platform"],p["account"]) for p in group if p["tier"]==t})}' for t in sorted({p['tier'] for p in group})) or NA,'类型分布':'、'.join(f'{t} {len({(p["platform"],p["account"].casefold()) for p in group if p.get("creator_category")==t})}' for t in sorted({p.get('creator_category','待核验') for p in group})) or NA})
     return rows
