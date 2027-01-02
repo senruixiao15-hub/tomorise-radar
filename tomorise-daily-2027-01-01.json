@@ -1,0 +1,21 @@
+{
+  "review": {
+    "day": "2027-01-01",
+    "reviewed": true,
+    "summary": "Cuemath 请家长回忆孩子独立解题的一刻，eTutorWorld 则问孩子今年想学什么。7 条官号帖对应 3 组选题。",
+    "featured": [
+      "Instagram:DhnsDAQBoNz",
+      "Instagram:Dhp_JzgNVqm",
+      "Facebook:pfbid024TkYf1MyiVqkZUUUEVqeMxRQAAzqAmPQ3RqDG128SKFM7NcxqwWkkBc6YCLgtU66l"
+    ],
+    "details": {
+      "Instagram:DhnsDAQBoNz": "美区配文写孩子说“先别告诉我答案”，想通后偷偷笑了。请家长分享最骄傲的数学时刻，再给出主页链接。",
+      "Instagram:Dhp_JzgNVqm": "全球号用孩子举起望远镜的照片开场，翻页看到孩子围着地球仪，配文说团队也为新一年定了教学目标。",
+      "Facebook:pfbid024TkYf1MyiVqkZUUUEVqeMxRQAAzqAmPQ3RqDG128SKFM7NcxqwWkkBc6YCLgtU66l": "先说真人老师会陪着孩子学，再请家长留言，说说孩子今年想学会哪一件事。"
+    },
+    "finding": "先讲孩子的进步，还是先问下一步想学什么？",
+    "action": "TomoRise 可用同一道应用题做两版结尾，分别问“上次孩子自己想通了哪一步”和“下次最想练哪一步”，比较每千次播放中描述具体困难的家长留言数。",
+    "coverage": "依据 3 组选题的配文与部分画面提出假设。全球号年终版带印度家长标签，不用于判断北美偏好。K12 官号待核，未收录不代表没有合作。"
+  },
+  "image_sha256": "1f6e1179559ce343240c63165ffe8daf63502cc1a01f1c2a364d42a3744d0c04"
+}
